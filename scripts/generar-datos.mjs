@@ -22,7 +22,9 @@ const corregirRespuesta = (texto) =>
     .replace(/\b([Pp])or ejemplo (?=[^,:])/g, '$1or ejemplo, ')
     .replace(/\(([A-G])\.(\d{1,2})\)/g, (_, letra, numero) => `(${letra}${numero.padStart(2, '0')})`)
     .replace('por correo y/o correo electrónico', 'por correo, por correo electrónico o por ambos medios')
-    .replace('de ocurrida la presunta infracción el proceso sigue', 'de ocurrida la presunta infracción, el proceso sigue');
+    .replace('de ocurrida la presunta infracción el proceso sigue', 'de ocurrida la presunta infracción, el proceso sigue')
+    // Incidencia #3: el número entre paréntesis obliga a releer. La cita literal del art. 161 no cambia.
+    .replace(/caduca al año \(1\)/g, 'caduca después de un año');
 const TITULO_CORREGIDO = {
   'L1843-2017-art1': 'Objeto: qué son los sistemas de fotodetección',
   'L1843-2017-art7': 'Parágrafo 2.º del art. 136 de la Ley 769: plazos de descuento si no hubo notificación',

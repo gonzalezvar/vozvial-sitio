@@ -90,6 +90,15 @@ describe('datos', () => {
     expect(enTemas).toHaveLength(PREGUNTAS.length);
   });
 
+  // Incidencia #3: las respuestas propias dicen el plazo de caducidad en palabras; las citas literales no cambian.
+  it('explica la caducidad sin números entre paréntesis', () => {
+    const caducidad = PREGUNTAS.find((p) => p.pregunta === '¿Qué es la caducidad de un comparendo?');
+    expect(caducidad?.respuesta).toContain('caduca después de un año');
+    expect(caducidad?.citas).toContain('L769-2002-art161');
+    for (const p of PREGUNTAS) expect(p.respuesta, p.id).not.toMatch(/al año \(1\)/);
+    expect(NORMAS['L769-2002-art161'].literal).toContain('caduca al año (1)');
+  });
+
   it('normaliza códigos de infracción', () => {
     expect(normalizarCodigo('c-2')).toBe('C02');
     expect(normalizarCodigo('C.29')).toBe('C29');
