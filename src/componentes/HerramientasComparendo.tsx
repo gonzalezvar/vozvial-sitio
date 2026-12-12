@@ -61,7 +61,7 @@ export function BuscadorCodigo() {
   );
 }
 
-/** Festivos del año, calculados con la Ley 51 de 1983. */
+/** Festivos del año, calculados con la Ley 51 de 1983 y la Ley 2578 de 2026. */
 export function TablaFestivos() {
   // El primer render usa el año de compilación, igual que el HTML publicado.
   const [anio, setAnio] = useState(__ANIO_COMPILACION__);

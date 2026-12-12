@@ -174,6 +174,10 @@ export function Comparendos() {
           <li>
             Los festivos de la <CitaNorma id="L51-1983-art1" corta />, incluidos los que se trasladan al lunes.
           </li>
+          <li>
+            El 9 de julio, Día de Nuestra Señora del Rosario de Chiquinquirá. Es festivo desde 2026 (
+            <CitaNorma id="L2578-2026-art6" corta />). Si no cae en lunes, se pasa al lunes siguiente.
+          </li>
           <li>El Jueves Santo y el Viernes Santo.</li>
         </ul>
         <Destacado tono="azul" titulo="Confirma tu fecha con el organismo de tránsito">

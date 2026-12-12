@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { buscarRespuesta, TEMAS_PREGUNTAS } from '../src/lib/buscador';
 import { casoMasUrgente, casosDeEjemplo, estadoCaso, ordenarCasos } from '../src/lib/casos';
 import { buscarInfraccion, normalizarCodigo, NORMAS, PREGUNTAS } from '../src/lib/datos';
-import { FechaCivil, calcularPlazo, estadoPlazo, etiquetaPlazo, festivos } from '../src/lib/plazos';
+import { FechaCivil, calculadora, calcularPlazo, estadoPlazo, etiquetaPlazo, festivos } from '../src/lib/plazos';
 import { partirEnFrases } from '../src/lib/voz';
 
 const f = (iso: string) => FechaCivil.desdeISO(iso);
@@ -34,7 +34,35 @@ describe('plazos en días hábiles', () => {
     expect(fechas).toContain('2026-11-16');
     expect(fechas).toContain('2026-04-02');
     expect(fechas).toContain('2026-04-03');
-    expect(fechas).toHaveLength(18);
+    expect(fechas).toHaveLength(19);
+  });
+
+  // Incidencia #2: el 9 de julio de 2026 (Ley 2578 de 2026) cae en jueves y se traslada al lunes 13.
+  describe('festivo del 13 de julio de 2026', () => {
+    it('aparece en la tabla como festivo trasladado', () => {
+      const festivo = festivos.festivosDelAnio(2026).find((x) => x.fecha.aISO() === '2026-07-13');
+      expect(festivo?.trasladado).toBe(true);
+      expect(festivo?.sustento).toContain('L2578-2026-art6');
+      expect(festivos.festivosEnRevisionDelAnio(2026)).toHaveLength(0);
+    });
+
+    it('fotodetección desde el 3 de julio vence el miércoles 22 y no cuenta el 13 ni el 20', () => {
+      const resultado = calcularPlazo('fotodeteccion', f('2026-07-03'));
+      expect(resultado.fechaLimite.aISO()).toBe('2026-07-22');
+      expect(resultado.festivosOmitidos.map((x) => x.fecha.aISO())).toEqual(['2026-07-13', '2026-07-20']);
+    });
+
+    it('en la vía desde el 9 de julio vence el viernes 17', () => {
+      expect(calcularPlazo('via', f('2026-07-09')).fechaLimite.aISO()).toBe('2026-07-17');
+    });
+
+    it('la tabla y la calculadora usan el mismo calendario', () => {
+      const deLaTabla = festivos.festivosDelAnio(2026).map((x) => x.fecha.aISO());
+      for (let dia = f('2026-01-01'); dia.anio === 2026; dia = dia.sumarDias(1)) {
+        if (dia.esFinDeSemana()) continue;
+        expect(calculadora.esDiaHabil(dia)).toBe(!deLaTabla.includes(dia.aISO()));
+      }
+    });
   });
 });
 
