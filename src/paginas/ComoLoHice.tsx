@@ -1,6 +1,7 @@
 import parametros from '../datos/parametros.json';
 import { Aviso, Carril, Destacado, Externo, Figura, Senal, Tabla, Termino } from '../componentes/Basicos';
 import { Cabecera } from '../componentes/Cabecera';
+import { VideoGuia } from '../componentes/VideoGuia';
 import { ENLACES, INFRACCIONES, NORMAS, PREGUNTAS } from '../lib/datos';
 import { FechaCivil } from '../lib/plazos';
 
@@ -117,6 +118,8 @@ export function ComoLoHice() {
           </li>
         </ol>
       </section>
+
+      <VideoGuia id="como-lo-hice" />
 
       <section className="seccion" aria-labelledby="titulo-wireframes">
         <h2 id="titulo-wireframes">Los wireframes de la Actividad 2</h2>

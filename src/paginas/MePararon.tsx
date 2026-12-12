@@ -3,6 +3,7 @@ import { Cabecera } from '../componentes/Cabecera';
 import { Grabadora } from '../componentes/Grabadora';
 import { Icono } from '../componentes/Icono';
 import { CitaLiteral } from '../componentes/Norma';
+import { VideoGuia } from '../componentes/VideoGuia';
 import { citaLarga } from '../lib/datos';
 import { DIAS_VIA } from '../lib/plazos';
 
@@ -83,6 +84,8 @@ export function MePararon() {
           </div>
         </div>
       </section>
+
+      <VideoGuia id="me-pararon" />
 
       <section className="seccion" aria-labelledby="titulo-datos-momento">
         <h2 id="titulo-datos-momento">Los datos del momento</h2>

@@ -1,6 +1,7 @@
 import { Aviso, Carril, Destacado, Externo, Figura, Senal, Tabla, Termino } from '../componentes/Basicos';
 import { Cabecera } from '../componentes/Cabecera';
 import { CitaNorma, TarjetaNorma } from '../componentes/Norma';
+import { VideoGuia } from '../componentes/VideoGuia';
 import { ENLACES } from '../lib/datos';
 import { DIAS_VIA } from '../lib/plazos';
 
@@ -116,6 +117,8 @@ export function Derechos() {
         </p>
         <TarjetaNorma id="L1801-2016-art21" />
       </section>
+
+      <VideoGuia id="derechos" />
 
       <section className="seccion" aria-labelledby="titulo-caminos">
         <h2 id="titulo-caminos">Tus dos caminos después del comparendo</h2>

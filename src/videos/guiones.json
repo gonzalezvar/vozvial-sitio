@@ -1,0 +1,116 @@
+[
+ {
+  "id": "inicio",
+  "titulo": "Mira cómo te ayuda VozVial",
+  "imagen": "/img/ilustracion-inicio.svg",
+  "escenas": [
+   { "tipo": "portada", "titulo": "Tu voz frente a un comparendo", "texto": "Así te ayuda VozVial, paso a paso.", "duracion": 4 },
+   { "tipo": "paso", "titulo": "Graba lo que pasa", "texto": "Toca «Me pararon» y graba el procedimiento con la fecha, la hora y la ubicación.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Pregunta con tu voz", "texto": "VozVial te dice tus derechos y la norma exacta que los respalda.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Calcula tu fecha límite", "texto": "Cuenta los días hábiles sin sábados, domingos ni festivos.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Guarda tu caso", "texto": "Tus casos y evidencias quedan en tu propio navegador.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Arma tu solicitud", "texto": "Prepara la solicitud de audiencia con tus datos.", "duracion": 5 },
+   { "tipo": "cierre", "titulo": "VozVial informa y organiza.", "texto": "No reemplaza a un abogado.", "duracion": 4 }
+  ]
+ },
+ {
+  "id": "me-pararon",
+  "titulo": "Mira cómo grabar lo que pasa",
+  "imagen": "/img/me-pararon.svg",
+  "escenas": [
+   { "tipo": "portada", "titulo": "Me pararon", "texto": "Cómo grabar lo que pasa con un toque.", "duracion": 4 },
+   { "tipo": "paso", "titulo": "Toca el botón de grabar", "texto": "Dice «Toca para grabar lo que pasa». Si el navegador pide permiso para usar el micrófono, acéptalo.", "duracion": 5.5 },
+   { "tipo": "paso", "titulo": "Deja el celular donde capte bien la voz", "texto": "Puede ser en el tablero o en tu mano.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Di en voz alta la fecha, la hora y el lugar", "texto": "Así quedan también dentro del audio.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Pide tu copia del comparendo", "texto": "El agente debe entregártela.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Toca «Terminar y guardar»", "texto": "El audio queda en Mis casos con la fecha, la hora y la ubicación, si diste permiso.", "duracion": 5.5 },
+   { "tipo": "cierre", "titulo": "Puedes grabar el procedimiento.", "texto": "Lo permite la Ley 1801 de 2016, artículo 21.", "duracion": 4.5 }
+  ]
+ },
+ {
+  "id": "derechos",
+  "titulo": "Mira qué hacer si te para un agente",
+  "imagen": "/img/senales.svg",
+  "escenas": [
+   { "tipo": "portada", "titulo": "Si te para un agente", "texto": "Seis pasos para cuidar tus derechos.", "duracion": 4 },
+   { "tipo": "paso", "titulo": "Detente en un lugar seguro", "texto": "Mantén la calma y ten a la mano tu licencia y los documentos del vehículo.", "duracion": 5.5 },
+   { "tipo": "paso", "titulo": "Graba lo que pasa", "texto": "Abre «Me pararon». La Ley 1801 de 2016 permite grabar los procedimientos de Policía.", "duracion": 5.5 },
+   { "tipo": "paso", "titulo": "Pide tu copia", "texto": "El agente debe entregarte copia de la orden de comparendo.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Revisa los datos", "texto": "Mira que estén tu nombre, tu número de licencia y el nombre y la placa del agente.", "duracion": 5.5 },
+   { "tipo": "paso", "titulo": "Firma, si es posible", "texto": "El comparendo va firmado por ti. Si no firmas, lo firma un testigo.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Anota la fecha", "texto": "Desde ese día corren tus 5 días hábiles. Regístralo en Mis casos.", "duracion": 5 },
+   { "tipo": "cierre", "titulo": "VozVial informa y organiza.", "texto": "No reemplaza a un abogado.", "duracion": 4 }
+  ]
+ },
+ {
+  "id": "comparendos",
+  "titulo": "Mira cómo se cuentan los días hábiles",
+  "imagen": "/img/plazo-dias.svg",
+  "escenas": [
+   { "tipo": "portada", "titulo": "Cómo se cuentan los días hábiles", "texto": "Ejemplo: te entregan el comparendo en la vía el viernes 10 de julio de 2026.", "duracion": 5 },
+   { "tipo": "calendario", "fase": 1, "titulo": "Día del comparendo", "texto": "Empiezas a contar el día siguiente al comparendo.", "duracion": 4.5 },
+   { "tipo": "calendario", "fase": 2, "titulo": "Fin de semana", "texto": "El sábado 11 y el domingo 12 no cuentan.", "duracion": 4.5 },
+   { "tipo": "calendario", "fase": 3, "titulo": "Festivo", "texto": "El lunes 13 de julio tampoco cuenta: es festivo.", "duracion": 4.5 },
+   { "tipo": "calendario", "fase": 4, "titulo": "Días hábiles", "texto": "Del martes 14 al viernes 17 cuentas cuatro días hábiles.", "duracion": 5.5 },
+   { "tipo": "calendario", "fase": 5, "titulo": "Otra pausa", "texto": "El fin de semana y el lunes 20 de julio, que es festivo, no cuentan.", "duracion": 5 },
+   { "tipo": "calendario", "fase": 6, "titulo": "Fecha límite", "texto": "El quinto día hábil es el martes 21 de julio: esa es tu fecha límite.", "duracion": 5.5 },
+   { "tipo": "cierre", "titulo": "En la vía tienes 5 días hábiles.", "texto": "Por fotodetección son 11, desde que recibes el comparendo. Usa la calculadora de esta página.", "duracion": 5.5 }
+  ]
+ },
+ {
+  "id": "preguntar",
+  "titulo": "Mira cómo preguntar con tu voz",
+  "imagen": "/img/preguntar.svg",
+  "escenas": [
+   { "tipo": "portada", "titulo": "Preguntar", "texto": "Cómo hacer tu pregunta con la voz o por escrito.", "duracion": 4 },
+   { "tipo": "paso", "titulo": "Toca el micrófono amarillo", "texto": "Si tu navegador pide permiso para usar el micrófono, acéptalo.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Haz tu pregunta con tus palabras", "texto": "Como si hablaras con una persona. También puedes escribirla.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Revisa lo que VozVial entendió", "texto": "Si está bien, toca «Enviar».", "duracion": 4.5 },
+   { "tipo": "paso", "titulo": "Lee o escucha la respuesta", "texto": "Cada respuesta trae la norma en que se basa.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Si no tiene información verificada, te lo dice", "texto": "Los valores de las multas se consultan en SIMIT.", "duracion": 5 },
+   { "tipo": "cierre", "titulo": "VozVial informa y organiza.", "texto": "No reemplaza a un abogado.", "duracion": 4 }
+  ]
+ },
+ {
+  "id": "mis-casos",
+  "titulo": "Mira cómo registrar tu comparendo",
+  "imagen": "/img/mis-casos.svg",
+  "escenas": [
+   { "tipo": "portada", "titulo": "Mis casos", "texto": "Cómo registrar tu comparendo y ver tu plazo.", "duracion": 4 },
+   { "tipo": "paso", "titulo": "Ten a la mano el comparendo", "texto": "En papel o en el mensaje que recibiste.", "duracion": 4.5 },
+   { "tipo": "paso", "titulo": "Toca «Registrar un comparendo»", "texto": "Escribe el número, la fecha, la placa y el código de infracción.", "duracion": 5.5 },
+   { "tipo": "paso", "titulo": "Indica cómo te llegó", "texto": "En la vía o por fotodetección.", "duracion": 4.5 },
+   { "tipo": "paso", "titulo": "Guarda", "texto": "VozVial calcula tu plazo en días hábiles y pone el caso en su lugar de la lista.", "duracion": 5.5 },
+   { "tipo": "paso", "titulo": "Agrega tus evidencias", "texto": "El audio de «Me pararon», fotos y notas con lo que recuerdas.", "duracion": 5 },
+   { "tipo": "cierre", "titulo": "Tus casos quedan en tu navegador.", "texto": "Puedes protegerlos con un PIN desde «Ajustes».", "duracion": 4.5 }
+  ]
+ },
+ {
+  "id": "ajustes",
+  "titulo": "Mira cómo ajustar VozVial",
+  "imagen": "/img/ajustes.svg",
+  "escenas": [
+   { "tipo": "portada", "titulo": "Ajustes", "texto": "Haz que VozVial se vea y se oiga a tu medida.", "duracion": 4 },
+   { "tipo": "letra", "titulo": "Elige el tamaño de letra", "texto": "Normal, Grande o Muy grande. Toda la página crece con la letra.", "duracion": 6 },
+   { "tipo": "paso", "titulo": "Escucha cada página", "texto": "Toca «Escuchar» y VozVial lee el texto en voz alta.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Crea tu cuenta y protege tus casos", "texto": "Con la sesión cerrada, Mis casos pide tu PIN antes de mostrar tus comparendos.", "duracion": 5.5 },
+   { "tipo": "paso", "titulo": "Borra tus datos cuando quieras", "texto": "Toca «Borrar todos mis datos» y confirma con «Sí, borrar todo». No se puede deshacer.", "duracion": 5.5 },
+   { "tipo": "cierre", "titulo": "Todo queda en tu navegador.", "texto": "VozVial no guarda tus datos en un servidor.", "duracion": 4.5 }
+  ]
+ },
+ {
+  "id": "como-lo-hice",
+  "titulo": "Mira el proceso en video",
+  "imagen": "/img/wireframes/movil-inicio.png",
+  "escenas": [
+   { "tipo": "portada", "titulo": "Cómo lo hice", "texto": "Del wireframe al sitio publicado.", "duracion": 4 },
+   { "tipo": "paso", "titulo": "Definí el problema y el público", "texto": "Conductores particulares, en especial personas mayores.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Dibujé los wireframes en Figma", "texto": "Fueron 11 pantallas para celular y 5 para escritorio.", "duracion": 5 },
+   { "tipo": "paso", "titulo": "Armé la base normativa", "texto": "Cada artículo se copió de su fuente oficial.", "duracion": 4.5 },
+   { "tipo": "paso", "titulo": "Programé el sitio con React", "texto": "Cada página tiene su propio archivo HTML.", "duracion": 4.5 },
+   { "tipo": "paso", "titulo": "Probé y publiqué", "texto": "Revisé cada página en celular y en escritorio, y publiqué el sitio en Railway.", "duracion": 5.5 },
+   { "tipo": "paso", "titulo": "Sigo mejorando con un tablero Kanban", "texto": "Cada mejora pasa por Pendiente, En desarrollo, En revisión y Terminado.", "duracion": 5.5 },
+   { "tipo": "cierre", "titulo": "El código es público.", "texto": "Está en GitHub: gonzalezvar/vozvial-sitio.", "duracion": 4.5 }
+  ]
+ }
+]

@@ -2,6 +2,7 @@ import { Aviso, Destacado, Externo, Figura, Tabla, Termino } from '../componente
 import { Cabecera } from '../componentes/Cabecera';
 import { CitaLiteral, CitaNorma, TextoLiteral } from '../componentes/Norma';
 import { BorrarDatos, PanelCuenta, PanelLetra, PanelVoz } from '../componentes/PanelesAjustes';
+import { VideoGuia } from '../componentes/VideoGuia';
 import { ENLACES } from '../lib/datos';
 
 export function Ajustes() {
@@ -22,6 +23,8 @@ export function Ajustes() {
           <PanelCuenta />
         </section>
       </div>
+
+      <VideoGuia id="ajustes" />
 
       <section className="seccion" aria-labelledby="titulo-pin">
         <h2 id="titulo-pin">Cómo te protege el PIN</h2>
