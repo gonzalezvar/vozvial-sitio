@@ -1,0 +1,108 @@
+{
+ "fecha_consulta": "2026-11-08",
+ "parametros": [
+  {
+   "id": "dias_habiles_via",
+   "valor": 5,
+   "unidad": "dias_habiles",
+   "punto_partida": "dia_siguiente_evento",
+   "descripcion": "Días hábiles que tienes para presentarte ante la autoridad de tránsito después de un comparendo impuesto en la vía. Se cuentan desde el día hábil siguiente a la fecha en que el agente te entregó el comparendo.",
+   "sustento": [
+    "L769-2002-art135",
+    "L769-2002-art136",
+    "L769-2002-art2"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "dias_habiles_fotodeteccion",
+   "valor": 11,
+   "unidad": "dias_habiles",
+   "punto_partida": "dia_siguiente_notificacion",
+   "descripcion": "Días hábiles que tiene el propietario del vehículo para presentarse ante la autoridad de tránsito por un comparendo de fotodetección. Se cuentan desde el día hábil siguiente al recibo del comparendo en su última dirección registrada en el RUNT.",
+   "sustento": [
+    "L1843-2017-art8"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "dias_habiles_envio_fotodeteccion",
+   "valor": 3,
+   "unidad": "dias_habiles",
+   "punto_partida": "dia_siguiente_validacion_comparendo",
+   "descripcion": "Días hábiles que tiene la autoridad (no tú) para enviar por correo o correo electrónico la copia del comparendo de fotodetección y sus soportes al propietario. Se cuentan desde la validación del comparendo por parte de la autoridad.",
+   "sustento": [
+    "L1843-2017-art8"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "porcentaje_pago_reducido_5_dias",
+   "valor": 50,
+   "unidad": "porcentaje",
+   "punto_partida": "no_aplica",
+   "descripcion": "Porcentaje del valor de la multa que pagas (no el descuento) si aceptas la infracción, pagas dentro del primer plazo del art. 136 y haces el curso sobre normas de tránsito.",
+   "sustento": [
+    "L769-2002-art136"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "porcentaje_pago_reducido_20_dias",
+   "valor": 75,
+   "unidad": "porcentaje",
+   "punto_partida": "no_aplica",
+   "descripcion": "Porcentaje del valor de la multa que pagas (no el descuento) si aceptas la infracción, pagas dentro del segundo plazo del art. 136 y haces el curso sobre normas de tránsito.",
+   "sustento": [
+    "L769-2002-art136"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "porcentaje_pago_fuera_de_plazo",
+   "valor": 100,
+   "unidad": "porcentaje",
+   "punto_partida": "no_aplica",
+   "descripcion": "Si aceptas la infracción y no pagas en los plazos de reducción, pagas el 100 % de la multa más intereses de mora. También es el 100 % si te declaran contraventor en la audiencia.",
+   "sustento": [
+    "L769-2002-art136"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "caducidad_accion_contravencional",
+   "valor": 1,
+   "unidad": "anios",
+   "punto_partida": "fecha_ocurrencia_hechos",
+   "descripcion": "La acción por una infracción de tránsito caduca al año, contado desde que ocurrieron los hechos. En ese año la autoridad debe decidir si impone la sanción.",
+   "sustento": [
+    "L769-2002-art161",
+    "L1843-2017-art11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "plazo_decision_recursos",
+   "valor": 1,
+   "unidad": "anios",
+   "punto_partida": "fecha_interposicion_recurso",
+   "descripcion": "La decisión sobre los recursos debe expedirse en un año contado desde que se presentaron en debida forma y a tiempo. Si no se deciden en ese plazo, se entienden fallados a favor de quien los presentó.",
+   "sustento": [
+    "L769-2002-art161",
+    "L1843-2017-art11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "prescripcion_sanciones",
+   "valor": 3,
+   "unidad": "anios",
+   "punto_partida": "fecha_ocurrencia_hechos",
+   "descripcion": "Las sanciones de tránsito prescriben en tres años contados desde que ocurrió el hecho. La prescripción se declara de oficio y se interrumpe con la notificación del mandamiento de pago.",
+   "sustento": [
+    "L769-2002-art159"
+   ],
+   "verificado": true
+  }
+ ]
+}

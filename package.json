@@ -1,0 +1,35 @@
+{
+  "name": "vozvial-sitio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sitio web de VozVial: derechos, plazos y registro de casos ante un comparendo de tránsito en Colombia.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && vite build --ssr src/entrada-servidor.tsx --outDir dist-ssr && node scripts/prerrenderizar.mjs",
+    "start": "serve dist --listen tcp://0.0.0.0:${PORT:-3000} --no-clipboard",
+    "preview": "serve dist --listen 4173 --no-clipboard",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@fontsource-variable/overpass": "5.3.0",
+    "@fontsource-variable/overpass-mono": "5.3.0",
+    "@fontsource-variable/source-serif-4": "5.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "serve": "14.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "6.3.0",
+    "typescript": "^5.9",
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
+  }
+}

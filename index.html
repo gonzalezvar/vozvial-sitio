@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es-CO" data-letra="normal">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#11151C" />
+    <link rel="icon" type="image/svg+xml" href="/img/icono.svg" />
+    <title>VozVial</title>
+    <meta name="description" content="VozVial te acompaña cuando recibes un comparendo de tránsito en Colombia." />
+    <script>
+      // Aplica el tamaño de letra guardado antes de pintar, para que la página no salte.
+      (function () {
+        var raiz = document.documentElement;
+        raiz.classList.add('con-js');
+        try {
+          var ajustes = JSON.parse(localStorage.getItem('vozvial.ajustes') || 'null');
+          if (ajustes && ajustes.letra) raiz.setAttribute('data-letra', ajustes.letra);
+        } catch (error) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="raiz"><!--contenido--></div>
+    <script type="module" src="/src/entrada-cliente.tsx"></script>
+  </body>
+</html>

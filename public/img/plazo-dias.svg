@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 264">
+  <rect width="560" height="264" rx="24" fill="#FFFFFF"/>
+  <g>
+    <rect x="20" y="20" width="64" height="64" rx="12" fill="#F1F3F6"/>
+    <rect x="96" y="20" width="64" height="64" rx="12" fill="#F1F3F6"/>
+    <rect x="172" y="20" width="64" height="64" rx="12" fill="#F1F3F6"/>
+    <rect x="248" y="20" width="64" height="64" rx="12" fill="#F1F3F6"/>
+    <rect x="324" y="20" width="64" height="64" rx="12" fill="#11151C"/>
+    <rect x="339" y="35" width="34" height="34" rx="6" transform="rotate(45 356 52)" fill="#FFC61A"/>
+    <path d="M356 43v11M356 60v.500" stroke="#11151C" stroke-width="4" stroke-linecap="round"/>
+    <rect x="400" y="20" width="64" height="64" rx="12" fill="#D3D9E2"/>
+    <rect x="476" y="20" width="64" height="64" rx="12" fill="#D3D9E2"/>
+    <path d="M414 34l36 36M450 34l-36 36M490 34l36 36M526 34l-36 36" stroke="#9AA4B2" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="20" y="100" width="64" height="64" rx="12" fill="#D3D9E2"/>
+    <path d="M34 114l36 36M70 114l-36 36" stroke="#9AA4B2" stroke-width="4" stroke-linecap="round"/>
+    <rect x="96" y="100" width="64" height="64" rx="12" fill="#FFC61A"/>
+    <rect x="172" y="100" width="64" height="64" rx="12" fill="#FFC61A"/>
+    <rect x="248" y="100" width="64" height="64" rx="12" fill="#FFC61A"/>
+    <rect x="324" y="100" width="64" height="64" rx="12" fill="#FFC61A"/>
+    <g fill="#11151C">
+      <circle cx="128" cy="132" r="6"/>
+      <circle cx="194" cy="132" r="6"/><circle cx="214" cy="132" r="6"/>
+      <circle cx="262" cy="132" r="6"/><circle cx="280" cy="132" r="6"/><circle cx="298" cy="132" r="6"/>
+      <circle cx="345" cy="122" r="6"/><circle cx="367" cy="122" r="6"/><circle cx="345" cy="142" r="6"/><circle cx="367" cy="142" r="6"/>
+    </g>
+    <rect x="400" y="100" width="64" height="64" rx="12" fill="#D3D9E2"/>
+    <rect x="476" y="100" width="64" height="64" rx="12" fill="#D3D9E2"/>
+    <path d="M414 114l36 36M450 114l-36 36M490 114l36 36M526 114l-36 36" stroke="#9AA4B2" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="23" y="183" width="58" height="58" rx="10" fill="#FFC61A" stroke="#D42A2A" stroke-width="6"/>
+    <g fill="#11151C">
+      <circle cx="40" cy="200" r="5.500"/><circle cx="64" cy="200" r="5.500"/><circle cx="52" cy="212" r="5.500"/><circle cx="40" cy="224" r="5.500"/><circle cx="64" cy="224" r="5.500"/>
+    </g>
+    <rect x="96" y="180" width="64" height="64" rx="12" fill="#F1F3F6"/>
+    <rect x="172" y="180" width="64" height="64" rx="12" fill="#F1F3F6"/>
+    <rect x="248" y="180" width="64" height="64" rx="12" fill="#F1F3F6"/>
+    <rect x="324" y="180" width="64" height="64" rx="12" fill="#F1F3F6"/>
+    <rect x="400" y="180" width="64" height="64" rx="12" fill="#F1F3F6"/>
+    <rect x="476" y="180" width="64" height="64" rx="12" fill="#F1F3F6"/>
+  </g>
+</svg>

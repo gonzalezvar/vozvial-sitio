@@ -1,0 +1,751 @@
+[
+ {
+  "codigo": "A01",
+  "grupo": "A",
+  "literal": "No transitar por la derecha de la vía.",
+  "sencilla": "Si vas en un vehículo sin motor o de tracción animal, no ir por la derecha de la vía.",
+  "otras": ""
+ },
+ {
+  "codigo": "A02",
+  "grupo": "A",
+  "literal": "Agarrarse de otro vehículo en circulación.",
+  "sencilla": "Si vas en un vehículo sin motor o de tracción animal, agarrarte de otro vehículo que va andando.",
+  "otras": ""
+ },
+ {
+  "codigo": "A03",
+  "grupo": "A",
+  "literal": "Transportar personas o cosas que disminuyan su visibilidad e incomoden la conducción.",
+  "sencilla": "Si vas en un vehículo sin motor o de tracción animal, llevar personas o cosas que te tapen la vista o te estorben para conducir.",
+  "otras": ""
+ },
+ {
+  "codigo": "A04",
+  "grupo": "A",
+  "literal": "Transitar por andenes y demás lugares destinados al tránsito de peatones.",
+  "sencilla": "Si vas en un vehículo sin motor o de tracción animal, ir por andenes o lugares para peatones.",
+  "otras": ""
+ },
+ {
+  "codigo": "A05",
+  "grupo": "A",
+  "literal": "No respetar las señales de tránsito.",
+  "sencilla": "Si vas en un vehículo sin motor o de tracción animal, no respetar las señales de tránsito.",
+  "otras": ""
+ },
+ {
+  "codigo": "A06",
+  "grupo": "A",
+  "literal": "Transitar sin los dispositivos luminosos requeridos.",
+  "sencilla": "Si vas en un vehículo sin motor o de tracción animal, andar sin las luces exigidas.",
+  "otras": ""
+ },
+ {
+  "codigo": "A07",
+  "grupo": "A",
+  "literal": "Transitar sin dispositivos que permitan la parada inmediata o con ellos, pero en estado defectuoso.",
+  "sencilla": "Si vas en un vehículo sin motor o de tracción animal, andar sin frenos o con frenos dañados.",
+  "otras": ""
+ },
+ {
+  "codigo": "A08",
+  "grupo": "A",
+  "literal": "Transitar por zonas prohibidas.",
+  "sencilla": "Si vas en un vehículo sin motor o de tracción animal, andar por zonas prohibidas.",
+  "otras": ""
+ },
+ {
+  "codigo": "A09",
+  "grupo": "A",
+  "literal": "Adelantar entre dos (2) vehículos automotores que estén en sus respectivos carriles.",
+  "sencilla": "Si vas en un vehículo sin motor o de tracción animal, pasar entre dos vehículos con motor que van en sus carriles.",
+  "otras": ""
+ },
+ {
+  "codigo": "A10",
+  "grupo": "A",
+  "literal": "Conducir por la vía férrea o por zonas de protección y seguridad.",
+  "sencilla": "Si vas en un vehículo sin motor o de tracción animal, ir por la vía del tren o por zonas de protección y seguridad.",
+  "otras": ""
+ },
+ {
+  "codigo": "A11",
+  "grupo": "A",
+  "literal": "Transitar por zonas restringidas o por vías de alta velocidad como autopistas y arterias, en este caso el vehículo no automotor será inmovilizado.",
+  "sencilla": "Si vas en un vehículo sin motor o de tracción animal, ir por zonas restringidas o vías rápidas como autopistas. El vehículo queda inmovilizado.",
+  "otras": "en este caso el vehículo no automotor será inmovilizado."
+ },
+ {
+  "codigo": "A12",
+  "grupo": "A",
+  "literal": "Prestar servicio público con este tipo de vehículos. Además, el vehículo será inmovilizado por primera vez, por el término de cinco días, por segunda vez veinte días y por tercera vez cuarenta días.",
+  "sencilla": "Prestar servicio público en un vehículo sin motor o de tracción animal. El vehículo queda inmovilizado 5, 20 o 40 días, según la vez.",
+  "otras": "Además, el vehículo será inmovilizado por primera vez, por el término de cinco días, por segunda vez veinte días y por tercera vez cuarenta días."
+ },
+ {
+  "codigo": "B01",
+  "grupo": "B",
+  "literal": "Conducir un vehículo sin llevar consigo la licencia de conducción.",
+  "sencilla": "Manejar sin llevar la licencia de conducción contigo.",
+  "otras": ""
+ },
+ {
+  "codigo": "B02",
+  "grupo": "B",
+  "literal": "Conducir un vehículo con la licencia de conducción vencida.",
+  "sencilla": "Manejar con la licencia de conducción vencida.",
+  "otras": ""
+ },
+ {
+  "codigo": "B03",
+  "grupo": "B",
+  "literal": "Sin placas, o sin el permiso vigente expedido por autoridad de tránsito.",
+  "sencilla": "Andar sin placas o sin el permiso vigente de tránsito. El vehículo queda inmovilizado.",
+  "otras": "En estos casos los vehículos serán inmovilizados."
+ },
+ {
+  "codigo": "B04",
+  "grupo": "B",
+  "literal": "Con placas adulteradas.",
+  "sencilla": "Andar con placas alteradas. El vehículo queda inmovilizado.",
+  "otras": "En estos casos los vehículos serán inmovilizados."
+ },
+ {
+  "codigo": "B05",
+  "grupo": "B",
+  "literal": "Con una sola placa, o sin el permiso vigente expedido por autoridad de tránsito.",
+  "sencilla": "Andar con una sola placa o sin el permiso vigente de tránsito. El vehículo queda inmovilizado.",
+  "otras": "En estos casos los vehículos serán inmovilizados."
+ },
+ {
+  "codigo": "B06",
+  "grupo": "B",
+  "literal": "Con placas falsas.",
+  "sencilla": "Andar con placas falsas. El vehículo queda inmovilizado.",
+  "otras": "En estos casos los vehículos serán inmovilizados."
+ },
+ {
+  "codigo": "B07",
+  "grupo": "B",
+  "literal": "No informar a la autoridad de tránsito competente el cambio de motor o color de un vehículo. En ambos casos, el vehículo será inmovilizado.",
+  "sencilla": "No avisar a tránsito que cambiaste el motor o el color del vehículo. El vehículo queda inmovilizado.",
+  "otras": "En ambos casos, el vehículo será inmovilizado."
+ },
+ {
+  "codigo": "B08",
+  "grupo": "B",
+  "literal": "No pagar el peaje en los sitios establecidos.",
+  "sencilla": "No pagar el peaje donde corresponde.",
+  "otras": ""
+ },
+ {
+  "codigo": "B09",
+  "grupo": "B",
+  "literal": "Utilizar equipos de sonido a volúmenes que incomoden a los pasajeros de un vehículo de servicio público.",
+  "sencilla": "Poner el equipo de sonido tan alto que moleste a los pasajeros de un vehículo de servicio público.",
+  "otras": ""
+ },
+ {
+  "codigo": "B10",
+  "grupo": "B",
+  "literal": "Conducir un vehículo con vidrios polarizados, entintados u oscurecidos, sin portar el permiso respectivo, de acuerdo a la reglamentación existente sobre la materia.",
+  "sencilla": "Manejar con vidrios polarizados u oscuros sin llevar el permiso.",
+  "otras": ""
+ },
+ {
+  "codigo": "B11",
+  "grupo": "B",
+  "literal": "Conducir un vehículo con propaganda, publicidad o adhesivos en sus vidrios que obstaculicen la visibilidad.",
+  "sencilla": "Manejar con publicidad o adhesivos en los vidrios que tapen la vista.",
+  "otras": ""
+ },
+ {
+  "codigo": "B12",
+  "grupo": "B",
+  "literal": "No respetar las normas establecidas por la autoridad competente para el tránsito de cortejos fúnebres.",
+  "sencilla": "No respetar las reglas de tránsito para los cortejos fúnebres.",
+  "otras": ""
+ },
+ {
+  "codigo": "B13",
+  "grupo": "B",
+  "literal": "No respetar las formaciones de tropas, la marcha de desfiles, procesiones, entierros, filas estudiantiles y las manifestaciones públicas y actividades deportivas, debidamente autorizadas por las autoridades de tránsito.",
+  "sencilla": "No respetar desfiles, procesiones, entierros, filas de estudiantes, manifestaciones o eventos deportivos autorizados.",
+  "otras": ""
+ },
+ {
+  "codigo": "B14",
+  "grupo": "B",
+  "literal": "Remolcar otro vehículo violando lo dispuesto por este código.",
+  "sencilla": "Remolcar otro vehículo sin cumplir lo que dice el Código.",
+  "otras": ""
+ },
+ {
+  "codigo": "B15",
+  "grupo": "B",
+  "literal": "Conducir un vehículo de servicio público que no lleve el aviso de tarifas oficiales en condiciones de fácil lectura para los pasajeros o poseer este aviso deteriorado o adulterado.",
+  "sencilla": "Manejar un vehículo de servicio público sin el aviso de tarifas legible, o con el aviso dañado o alterado.",
+  "otras": ""
+ },
+ {
+  "codigo": "B16",
+  "grupo": "B",
+  "literal": "Permitir que en un vehículo de servicio público para transporte de pasajeros se lleven animales u objetos que incomoden a los pasajeros.",
+  "sencilla": "Dejar que en un vehículo público de pasajeros lleven animales u objetos que molesten.",
+  "otras": ""
+ },
+ {
+  "codigo": "B17",
+  "grupo": "B",
+  "literal": "Abandonar un vehículo de servicio público con pasajeros.",
+  "sencilla": "Abandonar un vehículo de servicio público con pasajeros adentro.",
+  "otras": ""
+ },
+ {
+  "codigo": "B18",
+  "grupo": "B",
+  "literal": "Conducir un vehículo de transporte público individual de pasajeros sin cumplir con lo estipulado en el presente código.",
+  "sencilla": "Manejar un vehículo de transporte público individual de pasajeros sin cumplir el Código.",
+  "otras": ""
+ },
+ {
+  "codigo": "B19",
+  "grupo": "B",
+  "literal": "Realizar el cargue o descargue de un vehículo en sitios y horas prohibidas por las autoridades competentes, de acuerdo con lo establecido en las normas correspondientes.",
+  "sencilla": "Cargar o descargar el vehículo en sitios u horas prohibidos.",
+  "otras": ""
+ },
+ {
+  "codigo": "B20",
+  "grupo": "B",
+  "literal": "Transportar carne, pescado o alimentos fácilmente corruptibles, en vehículos que no cumplan las condiciones fijadas por el Ministerio de Transporte.",
+  "sencilla": "Llevar carne, pescado o alimentos que se dañan fácilmente en vehículos sin las condiciones que fija el Ministerio de Transporte.",
+  "otras": ""
+ },
+ {
+  "codigo": "B21",
+  "grupo": "B",
+  "literal": "Lavar vehículos en vía pública, en ríos, en canales y en quebradas.",
+  "sencilla": "Lavar vehículos en la calle, en ríos, canales o quebradas.",
+  "otras": ""
+ },
+ {
+  "codigo": "B22",
+  "grupo": "B",
+  "literal": "Llevar niños menores de diez (10) años en el asiento delantero.",
+  "sencilla": "Llevar niños menores de 10 años en el asiento de adelante.",
+  "otras": ""
+ },
+ {
+  "codigo": "B23",
+  "grupo": "B",
+  "literal": "Utilizar radios, equipos de sonido o de amplificación a volúmenes que superen los decibeles máximos establecidos por las autoridades ambientales. De igual forma utilizar pantallas, proyectores de imagen o similares en la parte delantera de los vehículos, mientras esté en movimiento.",
+  "sencilla": "Poner radio o sonido más alto de lo permitido, o usar pantallas adelante mientras el vehículo anda.",
+  "otras": ""
+ },
+ {
+  "codigo": "C01",
+  "grupo": "C",
+  "literal": "Presentar licencia de conducción adulterada o ajena, lo cual dará lugar a la inmovilización del vehículo.",
+  "sencilla": "Mostrar una licencia de conducción alterada o de otra persona. El vehículo queda inmovilizado.",
+  "otras": "lo cual dará lugar a la inmovilización del vehículo."
+ },
+ {
+  "codigo": "C02",
+  "grupo": "C",
+  "literal": "Estacionar un vehículo en sitios prohibidos.",
+  "sencilla": "Parquear en un sitio prohibido.",
+  "otras": ""
+ },
+ {
+  "codigo": "C03",
+  "grupo": "C",
+  "literal": "Bloquear una calzada o intersección con un vehículo, salvo cuando el bloqueo obedezca a la ocurrencia de un accidente de tránsito.",
+  "sencilla": "Bloquear una calle o un cruce con el vehículo, salvo que sea por un accidente.",
+  "otras": ""
+ },
+ {
+  "codigo": "C04",
+  "grupo": "C",
+  "literal": "Estacionar un vehículo sin tomar las debidas precauciones o sin colocar a la distancia señalada por este código, las señales de peligro reglamentarias.",
+  "sencilla": "Parquear sin tomar precauciones o sin poner las señales de peligro a la distancia que pide el Código.",
+  "otras": ""
+ },
+ {
+  "codigo": "C05",
+  "grupo": "C",
+  "literal": "No reducir la velocidad según lo indicado por este código, cuando transite por un cruce escolar en los horarios y días de funcionamiento de la institución educativa. Así mismo, cuando transite por cruces de hospitales o terminales de pasajeros.",
+  "sencilla": "No bajar la velocidad en cruces de colegios en su horario, ni en cruces de hospitales o terminales.",
+  "otras": ""
+ },
+ {
+  "codigo": "C06",
+  "grupo": "C",
+  "literal": "No utilizar el cinturón de seguridad por parte de los ocupantes del vehículo.",
+  "sencilla": "No usar el cinturón de seguridad. Aplica a quienes van en el vehículo.",
+  "otras": ""
+ },
+ {
+  "codigo": "C07",
+  "grupo": "C",
+  "literal": "Dejar de señalizar con las luces direccionales o mediante señales de mano y con la debida anticipación, la maniobra de giro o de cambio de carril.",
+  "sencilla": "No avisar con direccionales o con la mano, a tiempo, que vas a girar o cambiar de carril.",
+  "otras": ""
+ },
+ {
+  "codigo": "C08",
+  "grupo": "C",
+  "literal": "Transitar sin los dispositivos luminosos requeridos o sin los elementos determinados en este código.",
+  "sencilla": "Andar sin las luces o sin los elementos que exige el Código.",
+  "otras": ""
+ },
+ {
+  "codigo": "C09",
+  "grupo": "C",
+  "literal": "No respetar las señales de detención en el cruce de una línea férrea, o conducir por la vía férrea o por las zonas de protección y seguridad de ella.",
+  "sencilla": "No respetar las señales de parar en el cruce con la vía del tren, o andar por la vía del tren o sus zonas de protección.",
+  "otras": ""
+ },
+ {
+  "codigo": "C10",
+  "grupo": "C",
+  "literal": "Conducir un vehículo con una o varias puertas abiertas.",
+  "sencilla": "Manejar con una o más puertas abiertas.",
+  "otras": ""
+ },
+ {
+  "codigo": "C11",
+  "grupo": "C",
+  "literal": "No portar el equipo de prevención y seguridad establecido en este código o en la reglamentación correspondiente.",
+  "sencilla": "No llevar el equipo de prevención y seguridad que exige la norma.",
+  "otras": ""
+ },
+ {
+  "codigo": "C12",
+  "grupo": "C",
+  "literal": "Proveer de combustible un vehículo automotor con el motor encendido.",
+  "sencilla": "Echar combustible con el motor encendido.",
+  "otras": ""
+ },
+ {
+  "codigo": "C12A",
+  "grupo": "C",
+  "literal": "No apagar el motor del vehículo para la inspección canina.",
+  "sencilla": "No apagar el motor para la inspección con perros.",
+  "otras": ""
+ },
+ {
+  "codigo": "C13",
+  "grupo": "C",
+  "literal": "Conducir un vehículo automotor sin las adaptaciones pertinentes, cuando el conductor padece de limitación física.",
+  "sencilla": "Manejar sin las adaptaciones necesarias si tienes una limitación física.",
+  "otras": ""
+ },
+ {
+  "codigo": "C14",
+  "grupo": "C",
+  "literal": "Transitar por sitios restringidos o en horas prohibidas por la autoridad competente. Además, el vehículo será inmovilizado.",
+  "sencilla": "Andar por sitios restringidos o en horas prohibidas. El vehículo queda inmovilizado.",
+  "otras": "Además, el vehículo será inmovilizado."
+ },
+ {
+  "codigo": "C15",
+  "grupo": "C",
+  "literal": "Conducir un vehículo, particular o de servicio público, excediendo la capacidad autorizada en la licencia de tránsito o tarjeta de operación.",
+  "sencilla": "Llevar más pasajeros o carga de lo autorizado en la licencia de tránsito o la tarjeta de operación.",
+  "otras": ""
+ },
+ {
+  "codigo": "C16",
+  "grupo": "C",
+  "literal": "Conducir un vehículo escolar sin el permiso respectivo o los distintivos reglamentarios, además el vehículo será inmovilizado.",
+  "sencilla": "Manejar un vehículo escolar sin el permiso o sin los distintivos. El vehículo queda inmovilizado.",
+  "otras": "además el vehículo será inmovilizado."
+ },
+ {
+  "codigo": "C17",
+  "grupo": "C",
+  "literal": "Circular con combinaciones de vehículos de dos (2) o más unidades remolcadas, sin autorización especial de autoridad competente.",
+  "sencilla": "Andar con dos o más remolques sin autorización especial.",
+  "otras": ""
+ },
+ {
+  "codigo": "C18",
+  "grupo": "C",
+  "literal": "Conducir un vehículo autorizado para prestar servicio público con el taxímetro dañado, con los sellos rotos o etiquetas adhesivas con calibración vencida o adulteradas o cuando se carezca de él, o cuando aún teniéndolo, no cumpla con las normas mínimas de calidad y seguridad exigidas por la autoridad competente o este no esté en funcionamiento, además el vehículo será inmovilizado.",
+  "sencilla": "Manejar un vehículo de servicio público con el taxímetro dañado, alterado, vencido, sin funcionar o sin taxímetro. El vehículo queda inmovilizado.",
+  "otras": "además el vehículo será inmovilizado."
+ },
+ {
+  "codigo": "C19",
+  "grupo": "C",
+  "literal": "Dejar o recoger pasajeros en sitios distintos de los demarcados por las autoridades.",
+  "sencilla": "Dejar o recoger pasajeros fuera de los sitios marcados.",
+  "otras": ""
+ },
+ {
+  "codigo": "C20",
+  "grupo": "C",
+  "literal": "Conducir un vehículo de carga en que se transporten materiales de construcción o a granel sin las medidas de protección, higiene y seguridad ordenadas. Además el vehículo será inmovilizado.",
+  "sencilla": "Llevar materiales de construcción o a granel sin las medidas de protección. El vehículo queda inmovilizado.",
+  "otras": "Además el vehículo será inmovilizado."
+ },
+ {
+  "codigo": "C21",
+  "grupo": "C",
+  "literal": "No asegurar la carga para evitar que se caigan en la vía las cosas transportadas. Además, se inmovilizará el vehículo hasta tanto se remedie la situación.",
+  "sencilla": "No asegurar la carga y arriesgar que se caiga a la vía. El vehículo queda inmovilizado hasta que lo arregles.",
+  "otras": "Además, se inmovilizará el vehículo hasta tanto se remedie la situación."
+ },
+ {
+  "codigo": "C22",
+  "grupo": "C",
+  "literal": "Transportar carga de dimensiones superiores a las autorizadas sin cumplir con los requisitos exigidos. Además, el vehículo será inmovilizado hasta que se remedie dicha situación.",
+  "sencilla": "Llevar carga más grande de lo autorizado sin cumplir los requisitos. El vehículo queda inmovilizado hasta que lo arregles.",
+  "otras": "Además, el vehículo será inmovilizado hasta que se remedie dicha situación."
+ },
+ {
+  "codigo": "C23",
+  "grupo": "C",
+  "literal": "Impartir en vías públicas al público enseñanza práctica para conducir, sin estar autorizado para ello.",
+  "sencilla": "Enseñar a manejar en la calle sin estar autorizado.",
+  "otras": ""
+ },
+ {
+  "codigo": "C24",
+  "grupo": "C",
+  "literal": "Conducir motocicleta sin observar las normas establecidas en el presente código.",
+  "sencilla": "Manejar moto sin cumplir las normas del Código.",
+  "otras": ""
+ },
+ {
+  "codigo": "C25",
+  "grupo": "C",
+  "literal": "Transitar, cuando hubiere más de un carril, por el carril izquierdo de la vía a velocidad que entorpezca el tránsito de los demás vehículos.",
+  "sencilla": "Ir despacio por el carril izquierdo cuando hay más de un carril y estorbar a los demás.",
+  "otras": ""
+ },
+ {
+  "codigo": "C26",
+  "grupo": "C",
+  "literal": "Transitar en vehículos de 3.5 o más toneladas por el carril izquierdo de la vía cuando hubiere más de un carril.",
+  "sencilla": "Ir por el carril izquierdo en un vehículo de 3,5 toneladas o más cuando hay más de un carril.",
+  "otras": ""
+ },
+ {
+  "codigo": "C27",
+  "grupo": "C",
+  "literal": "Conducir un vehículo cuya carga o pasajeros obstruyan la visibilidad del conductor hacia el frente, atrás o costados, o impidan el control sobre el sistema de dirección, frenos o seguridad. Además el vehículo será inmovilizado.",
+  "sencilla": "Manejar con carga o pasajeros que te tapan la vista o te impiden controlar dirección, frenos o seguridad. El vehículo queda inmovilizado.",
+  "otras": "Además el vehículo será inmovilizado."
+ },
+ {
+  "codigo": "C28",
+  "grupo": "C",
+  "literal": "Hacer uso de dispositivos propios de vehículos de emergencia, por parte de conductores de otro tipo de vehículos.",
+  "sencilla": "Usar dispositivos propios de vehículos de emergencia, si tu vehículo no lo es.",
+  "otras": ""
+ },
+ {
+  "codigo": "C29",
+  "grupo": "C",
+  "literal": "Conducir un vehículo a velocidad superior a la máxima permitida.",
+  "sencilla": "Manejar a una velocidad superior a la máxima permitida.",
+  "otras": ""
+ },
+ {
+  "codigo": "C30",
+  "grupo": "C",
+  "literal": "No atender una señal de ceda el paso.",
+  "sencilla": "No respetar una señal de ceda el paso.",
+  "otras": ""
+ },
+ {
+  "codigo": "C31",
+  "grupo": "C",
+  "literal": "No acatar las señales o requerimientos impartidos por los agentes de tránsito.",
+  "sencilla": "No obedecer las señales o las órdenes de los agentes de tránsito.",
+  "otras": ""
+ },
+ {
+  "codigo": "C32",
+  "grupo": "C",
+  "literal": "No respetar el paso de peatones que cruzan una vía en sitio permitido para ellos o no darles la prelación en las franjas para ello establecidas.",
+  "sencilla": "No dejar pasar a los peatones que cruzan donde está permitido, o no darles prioridad en las franjas para ellos.",
+  "otras": ""
+ },
+ {
+  "codigo": "C33",
+  "grupo": "C",
+  "literal": "Poner un vehículo en marcha sin las precauciones para evitar choques.",
+  "sencilla": "Arrancar el vehículo sin precaución para evitar choques.",
+  "otras": ""
+ },
+ {
+  "codigo": "C34",
+  "grupo": "C",
+  "literal": "Reparar un vehículo en las vías públicas, parque o acera, o hacerlo en caso de emergencia, sin atender el procedimiento señalado en este código.",
+  "sencilla": "Reparar el vehículo en la calle, el parque o el andén, o hacerlo en una emergencia sin seguir el procedimiento del Código.",
+  "otras": ""
+ },
+ {
+  "codigo": "C35",
+  "grupo": "C",
+  "literal": "No realizar la revisión técnico-mecánica en el plazo legal establecido o cuando el vehículo no se encuentre en adecuadas condiciones técnico-mecánicas o de emisiones contaminantes, aun cuando porte los certificados correspondientes, además el vehículo será inmovilizado.",
+  "sencilla": "No hacer la revisión técnico-mecánica a tiempo, o andar con el vehículo en malas condiciones o contaminando, aunque tengas el certificado. El vehículo queda inmovilizado.",
+  "otras": "además el vehículo será inmovilizado."
+ },
+ {
+  "codigo": "C36",
+  "grupo": "C",
+  "literal": "Transportar carga en contenedores sin los dispositivos especiales de sujeción. El vehículo será inmovilizado.",
+  "sencilla": "Llevar contenedores sin los dispositivos para sujetarlos. El vehículo queda inmovilizado.",
+  "otras": "El vehículo será inmovilizado."
+ },
+ {
+  "codigo": "C37",
+  "grupo": "C",
+  "literal": "Transportar pasajeros en el platón de una camioneta picó o en la plataforma de un vehículo de carga, trátese de furgón o plataforma de estacas.",
+  "sencilla": "Llevar personas en el platón de una camioneta o en la plataforma de un vehículo de carga.",
+  "otras": ""
+ },
+ {
+  "codigo": "C38",
+  "grupo": "C",
+  "literal": "Usar sistemas móviles de comunicación o teléfonos instalados en los vehículos al momento de conducir, exceptuando si estos son utilizados con accesorios o equipos auxiliares que permitan tener las manos libres.",
+  "sencilla": "Usar el celular u otro sistema de comunicación mientras manejas, salvo con manos libres.",
+  "otras": ""
+ },
+ {
+  "codigo": "C39",
+  "grupo": "C",
+  "literal": "Vulnerar las reglas de estacionamiento contenidas en el artículo 77 de este Código.",
+  "sencilla": "Incumplir las reglas para parquear del artículo 77 del Código.",
+  "otras": ""
+ },
+ {
+  "codigo": "D01",
+  "grupo": "D",
+  "literal": "Guiar un vehículo sin haber obtenido la licencia de conducción correspondiente. Además, el vehículo será inmovilizado en el lugar de los hechos, hasta que este sea retirado por una persona autorizada por el infractor con licencia de conducción.",
+  "sencilla": "Manejar sin haber sacado la licencia de conducción. El vehículo queda inmovilizado hasta que lo retire alguien con licencia que tú autorices.",
+  "otras": "Además, el vehículo será inmovilizado en el lugar de los hechos, hasta que este sea retirado por una persona autorizada por el infractor con licencia de conducción."
+ },
+ {
+  "codigo": "D02",
+  "grupo": "D",
+  "literal": "Conducir sin portar los seguros ordenados por la ley. Además, el vehículo será inmovilizado.",
+  "sencilla": "Manejar sin llevar los seguros que exige la ley. El vehículo queda inmovilizado.",
+  "otras": "Además, el vehículo será inmovilizado."
+ },
+ {
+  "codigo": "D03",
+  "grupo": "D",
+  "literal": "Transitar en sentido contrario al estipulado para la vía, calzada o carril.",
+  "sencilla": "Ir en contravía.",
+  "otras": ""
+ },
+ {
+  "codigo": "D04",
+  "grupo": "D",
+  "literal": "No detenerse ante una luz roja o amarilla de semáforo, una señal de “PARE” o un semáforo intermitente en rojo.",
+  "sencilla": "No detenerte en semáforo en rojo o amarillo, en una señal de PARE o en un semáforo rojo intermitente.",
+  "otras": ""
+ },
+ {
+  "codigo": "D05",
+  "grupo": "D",
+  "literal": "Conducir un vehículo sobre aceras, plazas, vías peatonales, separadores, bermas, demarcaciones de canalización, zonas verdes o vías especiales para vehículos no motorizados.",
+  "sencilla": "Manejar por andenes, plazas, vías peatonales, separadores, bermas, zonas verdes o vías especiales para vehículos sin motor.",
+  "otras": ""
+ },
+ {
+  "codigo": "D06",
+  "grupo": "D",
+  "literal": "Adelantar a otro vehículo en berma, túnel, puente, curva, pasos a nivel y cruces no regulados o al aproximarse a la cima de una cuesta o donde la señal de tránsito correspondiente lo indique.",
+  "sencilla": "Adelantar en berma, túnel, puente, curva, paso a nivel o cruce no regulado, cerca de la cima de una subida o donde una señal lo prohíba.",
+  "otras": ""
+ },
+ {
+  "codigo": "D07",
+  "grupo": "D",
+  "literal": "Conducir realizando maniobras altamente peligrosas e irresponsables que pongan en peligro a las personas o las cosas.",
+  "sencilla": "Hacer maniobras muy peligrosas que ponen en riesgo a personas o cosas.",
+  "otras": ""
+ },
+ {
+  "codigo": "D08",
+  "grupo": "D",
+  "literal": "Conducir un vehículo sin luces o sin los dispositivos luminosos de posición, direccionales o de freno, o con alguna de ellas dañada, en las horas o circunstancias en que lo exige este código. Además, el vehículo será inmovilizado, cuando no le funcionen dos (2) o más de estas luces.",
+  "sencilla": "Manejar sin luces o con luces dañadas cuando el Código las exige. Si fallan dos o más, el vehículo queda inmovilizado.",
+  "otras": "Además, el vehículo será inmovilizado, cuando no le funcionen dos (2) o más de estas luces."
+ },
+ {
+  "codigo": "D09",
+  "grupo": "D",
+  "literal": "No permitir el paso de los vehículos de emergencia.",
+  "sencilla": "No dejar pasar a los vehículos de emergencia.",
+  "otras": ""
+ },
+ {
+  "codigo": "D10",
+  "grupo": "D",
+  "literal": "Conducir un vehículo para transporte escolar con exceso de velocidad.",
+  "sencilla": "Manejar un vehículo escolar con exceso de velocidad.",
+  "otras": ""
+ },
+ {
+  "codigo": "D11",
+  "grupo": "D",
+  "literal": "Permitir el servicio público de pasajeros que no tenga las salidas de emergencia exigidas. En este caso, la multa se impondrá solidariamente a la empresa a la cual esté afiliado y al propietario. Si se tratare de vehículo particular, se impondrá la sanción solidariamente al propietario.",
+  "sencilla": "Permitir servicio público de pasajeros en un vehículo sin salidas de emergencia. Responden juntos la empresa y el propietario. Si es particular, responde el propietario.",
+  "otras": "En este caso, la multa se impondrá solidariamente a la empresa a la cual esté afiliado y al propietario. Si se tratare de vehículo particular, se impondrá la sanción solidariamente al propietario."
+ },
+ {
+  "codigo": "D12",
+  "grupo": "D",
+  "literal": "Conducir un vehículo que, sin la debida autorización, se destine a un servicio diferente de aquel para el cual tiene licencia de tránsito. Además, el vehículo será inmovilizado por primera vez, por el término de cinco días, por segunda vez veinte días y por tercera vez cuarenta días.",
+  "sencilla": "Usar el vehículo para un servicio distinto al de su licencia de tránsito, sin autorización. Queda inmovilizado 5, 20 o 40 días, según la vez.",
+  "otras": "Además, el vehículo será inmovilizado por primera vez, por el término de cinco días, por segunda vez veinte días y por tercera vez cuarenta días."
+ },
+ {
+  "codigo": "D13",
+  "grupo": "D",
+  "literal": "En caso de transportar carga con peso superior al autorizado el vehículo será inmovilizado y el exceso deberá ser transbordado.",
+  "sencilla": "Llevar carga con más peso del autorizado. El vehículo queda inmovilizado y el exceso se pasa a otro vehículo.",
+  "otras": "En caso de transportar carga con peso superior al autorizado el vehículo será inmovilizado y el exceso deberá ser transbordado."
+ },
+ {
+  "codigo": "D14",
+  "grupo": "D",
+  "literal": "Las autoridades de tránsito ordenarán la inmovilización inmediata de los vehículos que usen para su movilización combustibles no regulados como gas propano u otros que pongan en peligro la vida de los usuarios o de los peatones.",
+  "sencilla": "Usar combustibles no regulados, como gas propano, que pongan en peligro a otros. El vehículo queda inmovilizado de inmediato.",
+  "otras": "Las autoridades de tránsito ordenarán la inmovilización inmediata de los vehículos que usen para su movilización combustibles no regulados como gas propano u otros que pongan en peligro la vida de los usuarios o de los peatones."
+ },
+ {
+  "codigo": "D15",
+  "grupo": "D",
+  "literal": "Cambio del recorrido o trazado de la ruta para vehículo de servicio de transporte público de pasajeros, autorizado por el organismo de tránsito correspondiente. En este caso, la multa se impondrá solidariamente a la empresa a la cual esté afiliado el vehículo y al propietario. Además el vehículo será inmovilizado, salvo casos de fuerza mayor que sean debidamente autorizados por el agente de tránsito.",
+  "sencilla": "Cambiar la ruta autorizada de un vehículo de transporte público de pasajeros. Responden juntos la empresa y el propietario. El vehículo queda inmovilizado, salvo fuerza mayor autorizada por el agente de tránsito.",
+  "otras": "En este caso, la multa se impondrá solidariamente a la empresa a la cual esté afiliado el vehículo y al propietario. Además el vehículo será inmovilizado, salvo casos de fuerza mayor que sean debidamente autorizados por el agente de tránsito."
+ },
+ {
+  "codigo": "E01",
+  "grupo": "E",
+  "literal": "Proveer combustible a vehículos de servicio público con pasajeros a bordo.",
+  "sencilla": "Echar combustible a un vehículo de servicio público con pasajeros adentro.",
+  "otras": ""
+ },
+ {
+  "codigo": "E02",
+  "grupo": "E",
+  "literal": "Negarse a prestar el servicio público sin causa justificada, siempre que dicha negativa cause alteración del orden público.",
+  "sencilla": "Negarte sin justa causa a prestar el servicio público, si eso altera el orden público.",
+  "otras": ""
+ },
+ {
+  "codigo": "E04",
+  "grupo": "E",
+  "literal": "Transportar en el mismo vehículo y al mismo tiempo personas y sustancias peligrosas como explosivos, tóxicos, radiactivos, combustibles no autorizados, etc. En estos casos se suspenderá la licencia por un (1) año y por dos (2) años cada vez que reincida. El vehículo será inmovilizado por un (1) año cada vez.",
+  "sencilla": "Llevar personas junto con sustancias peligrosas en el mismo vehículo. Te suspenden la licencia un año, o dos si reincides. El vehículo queda inmovilizado un año cada vez.",
+  "otras": "En estos casos se suspenderá la licencia por un (1) año y por dos (2) años cada vez que reincida. El vehículo será inmovilizado por un (1) año cada vez."
+ },
+ {
+  "codigo": "G01",
+  "grupo": "G",
+  "literal": "Transportar a más de una persona de manera simultánea en un vehículo eléctrico liviano de movilidad personal urbana que no esté expresamente diseñado para tal fin, o sin cumplir con las condiciones definidas por el Ministerio de Transporte en la reglamentación correspondiente.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, llevar a más de una persona si no está hecho para eso.",
+  "otras": ""
+ },
+ {
+  "codigo": "G02",
+  "grupo": "G",
+  "literal": "Circular-por la Red Vial Nacional, salvo en los tramos que cuenten con ciclo-infraestructura, siempre que esta no haya sido restringida expresamente por la autoridad competente. Esta infracción no se aplicará a las bicicletas eléctricas, las cuales podrán circular por la Red Vial Nacional en los términos definidos para las bicicletas.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, andar por la Red Vial Nacional fuera de tramos con cicloinfraestructura. No aplica a bicicletas eléctricas.",
+  "otras": ""
+ },
+ {
+  "codigo": "G03",
+  "grupo": "G",
+  "literal": "Circular sobre aceras, andenes, lugares destinados al tránsito de peatones o por vías en las que la autoridad competente haya prohibido expresamente su circulación.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, andar por andenes, lugares de peatones o vías donde está prohibido.",
+  "otras": ""
+ },
+ {
+  "codigo": "G04",
+  "grupo": "G",
+  "literal": "No circular por la ciclo-infraestructura habilitada en el tramo vial correspondiente, cuando esta cuente con condiciones adecuadas de seguridad y transitabilidad y no haya sido restringida expresamente. por la autoridad competente.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, no usar la cicloinfraestructura habilitada cuando es segura y no está restringida.",
+  "otras": ""
+ },
+ {
+  "codigo": "G05",
+  "grupo": "G",
+  "literal": "Circular por la vía permitida utilizando carriles distintos al derecho sin que sea necesario para adelantar o para girar a la izquierda; o circular en sentido contrario al de la vía, o por vías preferenciales o exclusivas del sistema de transporte público.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, ir por un carril distinto al derecho sin necesidad, ir en contravía o por carriles exclusivos del transporte público.",
+  "otras": ""
+ },
+ {
+  "codigo": "G06",
+  "grupo": "G",
+  "literal": "Superar los límites de velocidad establecidos para la ciclo-infraestructura o para las vías permitidas por las que circule, o exceder los máximos de 25 km/h en ciclo-infraestructura y 40 km/h en vías permitidas cuando dichos límites sean superiores.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, pasarte del límite de velocidad. El máximo es 25 km/h en cicloinfraestructura y 40 km/h en las vías permitidas.",
+  "otras": ""
+ },
+ {
+  "codigo": "G07",
+  "grupo": "G",
+  "literal": "Adelantar a otros vehículos por la derecha o entre vehículos que transiten por sus respectivos carriles.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, adelantar por la derecha o entre vehículos en sus carriles.",
+  "otras": ""
+ },
+ {
+  "codigo": "G08",
+  "grupo": "G",
+  "literal": "Realizar una maniobra de giro o de adelantamiento sin utilizar señales direccionales.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, girar o adelantar sin direccionales.",
+  "otras": ""
+ },
+ {
+  "codigo": "G09",
+  "grupo": "G",
+  "literal": "No respetar las señales o normas de tránsito aplicables en la cicloinfraestructura o en las vías permitidas.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, no respetar las señales o normas de tránsito.",
+  "otras": ""
+ },
+ {
+  "codigo": "G10",
+  "grupo": "G",
+  "literal": "Circular sin utilizar casco de seguridad que cumpla con las características definidas por el Ministerio de Transporte. Esta infracción dará lugar, además, a la inmovilización del vehículo.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, andar sin casco. El vehículo queda inmovilizado.",
+  "otras": "Esta infracción dará lugar, además, a la inmovilización del vehículo."
+ },
+ {
+  "codigo": "G11",
+  "grupo": "G",
+  "literal": "Circular entre las 18:00 y las 6:00 horas sin vestir prendas retrorreflectivas de identificación que cumplan con las características definidas por el Ministerio de Transporte.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, andar de 6 p. m. a 6 a. m. sin prendas reflectivas.",
+  "otras": ""
+ },
+ {
+  "codigo": "G12",
+  "grupo": "G",
+  "literal": "Circular sin que el vehículo cuente con dispositivos luminosos que proyecten luz blanca en la parte delantera y luz roja en la parte trasera.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, andar sin luz blanca adelante y luz roja atrás.",
+  "otras": ""
+ },
+ {
+  "codigo": "G13",
+  "grupo": "G",
+  "literal": "Transportar objetos que disminuyan la visibilidad, incomoden la conducción o constituyan un peligro para los demás actores de la vía.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, llevar objetos que tapen la vista, estorben o sean peligrosos.",
+  "otras": ""
+ },
+ {
+  "codigo": "G14",
+  "grupo": "G",
+  "literal": "Conducir en estado de embriaguez o bajo los efectos de sustancias psicoactivas. Esta infracción dará lugar, además, a la inmovilización del vehículo.",
+  "sencilla": "En un vehículo eléctrico liviano de uso personal, manejar borracho o bajo el efecto de drogas. El vehículo queda inmovilizado.",
+  "otras": "Esta infracción dará lugar, además, a la inmovilización del vehículo."
+ }
+]

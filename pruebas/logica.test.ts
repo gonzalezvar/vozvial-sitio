@@ -1,0 +1,104 @@
+import { describe, expect, it } from 'vitest';
+import { buscarRespuesta, TEMAS_PREGUNTAS } from '../src/lib/buscador';
+import { casoMasUrgente, casosDeEjemplo, estadoCaso, ordenarCasos } from '../src/lib/casos';
+import { buscarInfraccion, normalizarCodigo, NORMAS, PREGUNTAS } from '../src/lib/datos';
+import { FechaCivil, calcularPlazo, estadoPlazo, etiquetaPlazo, festivos } from '../src/lib/plazos';
+import { partirEnFrases } from '../src/lib/voz';
+
+const f = (iso: string) => FechaCivil.desdeISO(iso);
+
+describe('plazos en días hábiles', () => {
+  // Tabla de casos de la base normativa (docs/base-normativa.md de la app).
+  it.each([
+    ['via', '2026-11-06', '2026-11-13'],
+    ['via', '2026-11-13', '2026-11-23'],
+    ['fotodeteccion', '2026-11-13', '2026-12-01'],
+    ['via', '2026-12-04', '2026-12-14'],
+    ['fotodeteccion', '2026-12-18', '2027-01-06'],
+  ] as const)('%s desde %s vence el %s', (tipo, base, limite) => {
+    expect(calcularPlazo(tipo, f(base)).fechaLimite.aISO()).toBe(limite);
+  });
+
+  it('cuenta los días hábiles que quedan', () => {
+    const resultado = calcularPlazo('via', f('2026-11-13'));
+    expect(etiquetaPlazo(estadoPlazo(resultado, f('2026-11-19')))).toBe('Quedan 2 días hábiles');
+    expect(etiquetaPlazo(estadoPlazo(resultado, f('2026-11-20')))).toBe('Queda 1 día hábil');
+    expect(etiquetaPlazo(estadoPlazo(resultado, f('2026-11-21')))).toBe('Queda 1 día hábil');
+    expect(etiquetaPlazo(estadoPlazo(resultado, f('2026-11-23')))).toBe('Vence hoy');
+    expect(etiquetaPlazo(estadoPlazo(resultado, f('2026-11-24')))).toBe('Plazo vencido');
+  });
+
+  it('conoce los festivos de 2026', () => {
+    const fechas = festivos.festivosDelAnio(2026).map((x) => x.fecha.aISO());
+    expect(fechas).toContain('2026-11-02');
+    expect(fechas).toContain('2026-11-16');
+    expect(fechas).toContain('2026-04-02');
+    expect(fechas).toContain('2026-04-03');
+    expect(fechas).toHaveLength(18);
+  });
+});
+
+describe('casos de ejemplo', () => {
+  it.each(['2026-11-19', '2026-11-21', '2026-11-22', '2026-12-25', '2027-01-01', '2027-07-09'])('muestran cada estado si hoy es %s', (iso) => {
+    const hoy = f(iso);
+    const casos = ordenarCasos(casosDeEjemplo(hoy, new Date(`${iso}T15:00:00`)), hoy);
+    const estados = casos.map((c) => estadoCaso(c, hoy).clase);
+    expect(estados[3]).toBe('vencido');
+    expect(estados[2]).toBe('sin-comparendo');
+    expect(['vence-hoy', 'en-plazo']).toContain(estados[0]);
+    expect(estados[1]).toBe('en-plazo');
+    expect(casoMasUrgente(casos, hoy)?.caso.id).toBe('ejemplo-fotodeteccion');
+  });
+});
+
+describe('datos', () => {
+  it('cada pregunta cita normas que existen y pertenece a un tema', () => {
+    const enTemas = TEMAS_PREGUNTAS.flatMap((t) => t.preguntas);
+    for (const p of PREGUNTAS) {
+      for (const cita of p.citas) expect(NORMAS[cita], `${p.id} cita ${cita}`).toBeDefined();
+      expect(enTemas, p.id).toContain(p.id);
+    }
+    expect(new Set(enTemas).size).toBe(enTemas.length);
+    expect(enTemas).toHaveLength(PREGUNTAS.length);
+  });
+
+  it('normaliza códigos de infracción', () => {
+    expect(normalizarCodigo('c-2')).toBe('C02');
+    expect(normalizarCodigo('C.29')).toBe('C29');
+    expect(normalizarCodigo('hola')).toBeNull();
+    expect(buscarInfraccion('c 02')?.sencilla).toBe('Parquear en un sitio prohibido.');
+    expect(buscarInfraccion('Z99')).toBeNull();
+  });
+});
+
+describe('buscador de preguntas', () => {
+  it.each([
+    ['¿Cómo pido la audiencia para impugnar el comparendo?', 'PV-005'],
+    ['puedo grabar al agente', 'PV-002'],
+    ['me pueden inmovilizar el carro', 'PV-020'],
+    ['cuantos dias tengo para la fotomulta', 'PV-010'],
+    ['cuánto cuesta la multa por pasarme un semáforo', 'PV-VALOR'],
+    ['qué pasa si no me presento', 'PV-007'],
+    ['necesito abogado', 'PV-008'],
+    ['cuando prescribe la multa', 'PV-028'],
+    ['hay descuento si pago rapido', 'PV-024'],
+    ['no quiero firmar el comparendo', 'PV-040'],
+  ])('"%s" responde %s', (texto, id) => {
+    const resultado = buscarRespuesta(texto);
+    expect(resultado.respuesta?.id, `puntaje ${resultado.puntaje.toFixed(2)}, sugerencias ${resultado.sugerencias.map((s) => s.id)}`).toBe(id);
+  });
+
+  it.each(['receta de arepas con queso', 'quién ganó el partido de ayer', 'cómo saco el pasaporte', 'hola', ''])('se abstiene con "%s"', (texto) => {
+    const resultado = buscarRespuesta(texto);
+    expect(resultado.respuesta, `puntaje ${resultado.puntaje.toFixed(2)}`).toBeNull();
+  });
+});
+
+describe('voz', () => {
+  it('parte textos largos en frases cortas sin perder palabras', () => {
+    const texto = 'Si no estás de acuerdo con el comparendo, preséntate ante la autoridad de tránsito dentro de los 5 días hábiles siguientes. '.repeat(6);
+    const frases = partirEnFrases(texto);
+    expect(frases.every((x) => x.length <= 220)).toBe(true);
+    expect(frases.join(' ').replace(/\s+/g, ' ')).toBe(texto.trim().replace(/\s+/g, ' '));
+  });
+});

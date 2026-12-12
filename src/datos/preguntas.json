@@ -1,0 +1,766 @@
+[
+ {
+  "id": "PV-001",
+  "pregunta": "¿Qué hago si me para un agente de tránsito y me pone un comparendo?",
+  "respuesta": "El agente debe entregarte copia de la orden de comparendo. Ese comparendo te ordena presentarte ante la autoridad de tránsito dentro de los cinco (5) días hábiles siguientes.",
+  "citas": [
+   "L769-2002-art135"
+  ],
+  "variantes": [
+   "me paro el transito que hago",
+   "me pararon y me van a poner un comparendo, que debo hacer",
+   "el agente me detuvo y me dio un papel, ahora que hago",
+   "que pasa cuando el de transito me para y me hace un parte",
+   "me hicieron un parte en la calle que tengo que hacer"
+  ],
+  "temas": [
+   "comparendo",
+   "procedimiento",
+   "me_pararon",
+   "plazos"
+  ]
+ },
+ {
+  "id": "PV-002",
+  "pregunta": "¿Puedo grabar con el celular cuando me para la Policía?",
+  "respuesta": "La Ley 1801 de 2016 dice que todo procedimiento policivo podrá ser grabado con cualquier medio de las tecnologías de información y comunicación. La norma habla de procedimientos de Policía; no dice de forma expresa si cubre a agentes de tránsito que no son policías.",
+  "citas": [
+   "L1801-2016-art21"
+  ],
+  "variantes": [
+   "puedo grabar al policia",
+   "es legal grabar con el celular un procedimiento de la policia",
+   "me deja grabar el agente o no",
+   "puedo filmar cuando me paran"
+  ],
+  "temas": [
+   "grabacion",
+   "derechos",
+   "me_pararon",
+   "evidencias"
+  ]
+ },
+ {
+  "id": "PV-003",
+  "pregunta": "¿Me pueden prohibir que grabe el procedimiento?",
+  "respuesta": "La Ley 1801 de 2016 prohíbe a cualquier persona impedir que se graben los procedimientos policivos, salvo las restricciones expresas de ley. La autoridad de Policía que impida la grabación sin justificación legal incurre en causal de mala conducta. La norma no dice de forma expresa si cubre a agentes de tránsito que no son policías.",
+  "citas": [
+   "L1801-2016-art21"
+  ],
+  "variantes": [
+   "el policia me dijo que no grabara, puede hacer eso",
+   "me pueden impedir grabar",
+   "es prohibido que no me dejen grabar",
+   "el agente dice que no se puede grabar, es verdad"
+  ],
+  "temas": [
+   "grabacion",
+   "derechos",
+   "me_pararon"
+  ]
+ },
+ {
+  "id": "PV-004",
+  "pregunta": "¿Cuánto tiempo tengo para presentarme si me pusieron un comparendo en la calle?",
+  "respuesta": "El comparendo te ordena presentarte ante la autoridad de tránsito dentro de los cinco (5) días hábiles siguientes. Si no aceptas la infracción, debes comparecer en audiencia pública.",
+  "citas": [
+   "L769-2002-art135",
+   "L769-2002-art136"
+  ],
+  "variantes": [
+   "cuantos dias tengo para impugnar un comparendo",
+   "cuanto tiempo tengo para reclamar la multa",
+   "hasta cuando puedo ir al transito despues del comparendo",
+   "cuantos dias habiles hay para presentarse",
+   "tengo plazo para pelear el parte"
+  ],
+  "temas": [
+   "plazos",
+   "comparendo",
+   "audiencia",
+   "impugnar"
+  ]
+ },
+ {
+  "id": "PV-005",
+  "pregunta": "¿Cómo pido la audiencia para impugnar el comparendo?",
+  "respuesta": "Si rechazas la infracción, debes comparecer ante el funcionario de tránsito en audiencia pública, dentro de los cinco (5) días hábiles siguientes a la notificación del comparendo. Allí el funcionario decreta las pruebas conducentes que pidas y las que considere útiles.",
+  "citas": [
+   "L769-2002-art136"
+  ],
+  "variantes": [
+   "como hago para impugnar una multa",
+   "quiero pelear el comparendo, como se hace",
+   "no estoy de acuerdo con la multa que hago",
+   "como solicito audiencia en transito",
+   "yo no cometi esa infraccion como reclamo"
+  ],
+  "temas": [
+   "audiencia",
+   "impugnar",
+   "pruebas"
+  ]
+ },
+ {
+  "id": "PV-006",
+  "pregunta": "¿Puedo llevar pruebas a la audiencia?",
+  "respuesta": "Sí. El comparendo debe indicarte que en la audiencia se decretarán o practicarán las pruebas que solicites. El funcionario decreta las pruebas conducentes que pidas.",
+  "citas": [
+   "L769-2002-art135",
+   "L769-2002-art136"
+  ],
+  "variantes": [
+   "puedo presentar fotos o videos en la audiencia",
+   "me reciben pruebas en transito",
+   "puedo pedir que miren mis pruebas",
+   "sirve llevar testigos a la audiencia"
+  ],
+  "temas": [
+   "audiencia",
+   "pruebas",
+   "evidencias"
+  ]
+ },
+ {
+  "id": "PV-007",
+  "pregunta": "¿Qué pasa si no me presento dentro del plazo?",
+  "respuesta": "Si no te presentas sin justa causa comprobada dentro de los cinco (5) días hábiles siguientes a la notificación del comparendo, después de treinta (30) días calendario de ocurrida la presunta infracción, el proceso sigue y quedas vinculado. Se falla en audiencia pública y se notifica en estrados.",
+  "citas": [
+   "L769-2002-art136"
+  ],
+  "variantes": [
+   "que pasa si no voy al transito",
+   "si no voy a la audiencia que me pasa",
+   "se me paso el plazo para presentarme",
+   "no fui en los 5 dias que pasa ahora"
+  ],
+  "temas": [
+   "plazos",
+   "audiencia",
+   "comparecencia"
+  ]
+ },
+ {
+  "id": "PV-008",
+  "pregunta": "¿Necesito un abogado para la audiencia?",
+  "respuesta": "Puedes presentarte tú mismo. Si nombras un apoderado (alguien que te representa), debe ser abogado en ejercicio.",
+  "citas": [
+   "L769-2002-art138",
+   "L769-2002-art135"
+  ],
+  "variantes": [
+   "me toca pagar abogado",
+   "tengo que ir con abogado a transito",
+   "puedo ir yo mismo a la audiencia",
+   "puede ir otra persona por mi a la audiencia"
+  ],
+  "temas": [
+   "audiencia",
+   "apoderado",
+   "abogado",
+   "comparecencia"
+  ]
+ },
+ {
+  "id": "PV-009",
+  "pregunta": "¿Qué es un comparendo?",
+  "respuesta": "Es la orden formal de notificación para que el presunto contraventor se presente ante la autoridad de tránsito por una infracción. La multa es otra cosa: es la sanción en dinero.",
+  "citas": [
+   "L769-2002-art2"
+  ],
+  "variantes": [
+   "que es un comparendo",
+   "que significa comparendo",
+   "el comparendo es lo mismo que la multa",
+   "que quiere decir que me hicieron un comparendo"
+  ],
+  "temas": [
+   "definiciones",
+   "comparendo",
+   "multa"
+  ]
+ },
+ {
+  "id": "PV-010",
+  "pregunta": "¿Cuánto tiempo tengo para presentarme por una fotomulta?",
+  "respuesta": "Si eres el propietario, el comparendo te ordena presentarte ante la autoridad de tránsito dentro de los once (11) días hábiles siguientes a la entrega. Se cuentan a partir del recibo del comparendo en tu última dirección registrada en el RUNT.",
+  "citas": [
+   "L1843-2017-art8"
+  ],
+  "variantes": [
+   "cuantos dias tengo por una fotomulta",
+   "me llego una fotomulta cuanto tiempo tengo",
+   "plazo para la camara que me cogio",
+   "cuanto tiempo hay para reclamar una foto multa",
+   "fotodeteccion cuantos dias habiles"
+  ],
+  "temas": [
+   "fotodeteccion",
+   "plazos",
+   "comparecencia"
+  ]
+ },
+ {
+  "id": "PV-011",
+  "pregunta": "¿Los días de la fotomulta se cuentan desde la infracción o desde que me llega?",
+  "respuesta": "Los once (11) días hábiles se cuentan a partir del recibo del comparendo en tu última dirección registrada en el RUNT, no desde el día de la infracción.",
+  "citas": [
+   "L1843-2017-art8"
+  ],
+  "variantes": [
+   "desde cuando cuentan los dias de la fotomulta",
+   "los 11 dias son desde que paso o desde que me llego la carta",
+   "cuenta la fecha de la camara o la fecha en que recibi el comparendo",
+   "cuando empieza a correr el plazo de la fotomulta"
+  ],
+  "temas": [
+   "fotodeteccion",
+   "plazos",
+   "notificacion"
+  ]
+ },
+ {
+  "id": "PV-012",
+  "pregunta": "¿Cómo me llega una fotomulta?",
+  "respuesta": "La autoridad envía copia del comparendo y sus soportes por correo, por correo electrónico o por ambos medios al propietario del vehículo. Debe enviarla dentro de los tres (3) días hábiles siguientes a la validación del comparendo.",
+  "citas": [
+   "L1843-2017-art8"
+  ],
+  "variantes": [
+   "como me notifican una fotomulta",
+   "me mandan la fotomulta por correo",
+   "como me entero de una multa de camara",
+   "cuanto se demoran en mandarme la fotomulta"
+  ],
+  "temas": [
+   "fotodeteccion",
+   "notificacion",
+   "procedimiento"
+  ]
+ },
+ {
+  "id": "PV-013",
+  "pregunta": "¿Qué pasa si no actualicé mi dirección en el RUNT?",
+  "respuesta": "Actualizar la dirección de notificaciones en el RUNT es responsabilidad del propietario. Si no lo haces, la autoridad envía el comparendo a la última dirección registrada, quedas vinculado al proceso y las decisiones que sigan se te notifican en estrados.",
+  "citas": [
+   "L1843-2017-art8"
+  ],
+  "variantes": [
+   "me cambie de casa y no actualice el runt",
+   "tengo la direccion vieja en el runt",
+   "que pasa si el runt tiene otra direccion",
+   "tengo que actualizar mis datos en el runt"
+  ],
+  "temas": [
+   "fotodeteccion",
+   "runt",
+   "notificacion",
+   "propietario"
+  ]
+ },
+ {
+  "id": "PV-014",
+  "pregunta": "¿Una cámara sirve como prueba de una infracción?",
+  "respuesta": "Sí. Las ayudas tecnológicas como cámaras de video y equipos electrónicos de lectura que permitan con precisión la identificación del vehículo o del conductor son válidas como prueba y dan lugar a un comparendo.",
+  "citas": [
+   "L769-2002-art129",
+   "L1843-2017-art1"
+  ],
+  "variantes": [
+   "las camaras sirven de prueba",
+   "me pueden multar solo por una foto",
+   "una camara de video puede probar la infraccion",
+   "vale como prueba lo que graba una camara de transito"
+  ],
+  "temas": [
+   "fotodeteccion",
+   "pruebas",
+   "camaras"
+  ]
+ },
+ {
+  "id": "PV-015",
+  "pregunta": "¿Tiene que haber una señal que avise que hay cámara?",
+  "respuesta": "Sí. Donde funcionen estos sistemas debe haber en la vía señales visibles, antes de iniciar la zona, que informen que es una zona vigilada por cámaras o radar.",
+  "citas": [
+   "L1843-2017-art10"
+  ],
+  "variantes": [
+   "tienen que avisar donde hay camaras",
+   "debe haber letrero de fotomulta",
+   "antes de la camara tiene que haber un aviso",
+   "la señal de zona vigilada es obligatoria"
+  ],
+  "temas": [
+   "fotodeteccion",
+   "camaras",
+   "senalizacion"
+  ]
+ },
+ {
+  "id": "PV-016",
+  "pregunta": "¿Me pueden cobrar una multa por algo que hizo otra persona?",
+  "respuesta": "La ley dice que las multas no podrán ser impuestas a persona distinta de quien cometió la infracción.",
+  "citas": [
+   "L769-2002-art129"
+  ],
+  "variantes": [
+   "la multa se la pueden poner a otra persona",
+   "me pueden multar por lo que hizo otro",
+   "la multa es para el que cometio la infraccion o para cualquiera"
+  ],
+  "temas": [
+   "multa",
+   "propietario",
+   "derechos"
+  ]
+ },
+ {
+  "id": "PV-017",
+  "pregunta": "No me notificaron la fotomulta, ¿pierdo el descuento?",
+  "respuesta": "Si se demuestra que el comparendo de fotodetección no fue notificado o fue indebidamente notificado, los términos para la reducción de la sanción comienzan a correr desde la fecha de la notificación del comparendo.",
+  "citas": [
+   "L1843-2017-art7",
+   "L769-2002-art136"
+  ],
+  "variantes": [
+   "nunca me llego la fotomulta y ya paso el descuento",
+   "me notificaron mal la fotomulta que pasa con el descuento",
+   "no me avisaron de la camara y ya paso el tiempo de la rebaja",
+   "fotomulta mal notificada descuento"
+  ],
+  "temas": [
+   "fotodeteccion",
+   "notificacion",
+   "descuentos"
+  ]
+ },
+ {
+  "id": "PV-018",
+  "pregunta": "¿Puedo presentarme a distancia por una fotomulta?",
+  "respuesta": "La Ley 1843 de 2017 ordenó a quienes operan los sistemas de detección implementar mecanismos electrónicos para que el presunto infractor comparezca a distancia. La ley no dice si cada autoridad ya lo hizo: pregúntalo en tu organismo de tránsito.",
+  "citas": [
+   "L1843-2017-art12"
+  ],
+  "variantes": [
+   "puedo hacer la audiencia virtual de la fotomulta",
+   "tengo que ir en persona por la fotomulta",
+   "hay forma de comparecer por internet",
+   "audiencia virtual por camara"
+  ],
+  "temas": [
+   "fotodeteccion",
+   "comparecencia",
+   "audiencia"
+  ]
+ },
+ {
+  "id": "PV-019",
+  "pregunta": "¿Una empresa privada me puede poner un comparendo?",
+  "respuesta": "Solo las autoridades de tránsito pueden expedir y recaudar comparendos por infracciones en su jurisdicción. No pueden entregar esa facultad a una entidad privada, ni por delegación ni por convenio.",
+  "citas": [
+   "L1843-2017-art4"
+  ],
+  "variantes": [
+   "quien puede poner comparendos",
+   "la empresa de las camaras puede multarme",
+   "un privado puede cobrar fotomultas",
+   "quien es el que expide los comparendos"
+  ],
+  "temas": [
+   "fotodeteccion",
+   "autoridad_competente",
+   "comparendo"
+  ]
+ },
+ {
+  "id": "PV-020",
+  "pregunta": "¿Me pueden inmovilizar el carro?",
+  "respuesta": "La inmovilización es suspender temporalmente la circulación del vehículo. Se lleva a un parqueadero autorizado hasta que se corrija la causa, salvo que se pueda corregir en el sitio. Varias infracciones del artículo 131 traen además la inmovilización, por ejemplo, conducir sin portar los seguros ordenados por la ley (D02).",
+  "citas": [
+   "L769-2002-art125",
+   "L769-2002-art2",
+   "L769-2002-art131"
+  ],
+  "variantes": [
+   "me pueden quitar el carro",
+   "que es la inmovilizacion",
+   "me pueden llevar la moto a los patios",
+   "cuando inmovilizan un vehiculo",
+   "me van a inmovilizar que significa"
+  ],
+  "temas": [
+   "inmovilizacion",
+   "patios",
+   "definiciones"
+  ]
+ },
+ {
+  "id": "PV-021",
+  "pregunta": "¿Cómo saco mi vehículo de los patios?",
+  "respuesta": "La autoridad de tránsito emite la orden de entrega después de comprobar que se corrigió la causa de la inmovilización. Se entrega al propietario o al infractor, que prueba esa calidad con documentos.",
+  "citas": [
+   "L769-2002-art125"
+  ],
+  "variantes": [
+   "como recupero el carro inmovilizado",
+   "que necesito para que me entreguen la moto",
+   "cuando me devuelven el carro de los patios",
+   "quien me entrega el vehiculo inmovilizado"
+  ],
+  "temas": [
+   "inmovilizacion",
+   "patios",
+   "entrega del vehiculo"
+  ]
+ },
+ {
+  "id": "PV-022",
+  "pregunta": "¿Quién paga el parqueadero cuando inmovilizan el vehículo?",
+  "respuesta": "El propietario del vehículo es el responsable del pago al parqueadero por el tiempo que estuvo inmovilizado.",
+  "citas": [
+   "L769-2002-art125"
+  ],
+  "variantes": [
+   "quien paga los patios",
+   "me toca pagar el parqueadero de transito",
+   "el parqueadero de la inmovilizacion lo paga el dueño"
+  ],
+  "temas": [
+   "inmovilizacion",
+   "patios",
+   "parqueadero"
+  ]
+ },
+ {
+  "id": "PV-023",
+  "pregunta": "¿Qué pasa si se pierden cosas de mi carro en los patios?",
+  "respuesta": "Al entrar y al salir del lugar de inmovilización se hace inventario de lo que hay en el vehículo y de su estado exterior. Si hay diferencias, el propietario o administrador del parqueadero incurre en multa y debe responder por lo extraviado, dañado o averiado.",
+  "citas": [
+   "L769-2002-art125"
+  ],
+  "variantes": [
+   "me robaron cosas del carro en el parqueadero de transito",
+   "hacen inventario cuando se llevan el carro",
+   "mi carro salio rayado de los patios",
+   "faltan cosas en mi vehiculo inmovilizado"
+  ],
+  "temas": [
+   "inmovilizacion",
+   "patios",
+   "parqueadero"
+  ]
+ },
+ {
+  "id": "PV-024",
+  "pregunta": "¿Hay descuento si pago la multa rápido?",
+  "respuesta": "Si aceptas la infracción, puedes pagar el 50 % del valor de la multa dentro de los cinco (5) días siguientes a la orden de comparendo, o el 75 % dentro de los veinte días siguientes. En los dos casos debes asistir a un curso sobre normas de tránsito.",
+  "citas": [
+   "L769-2002-art136"
+  ],
+  "variantes": [
+   "cuanto me descuentan si pago rapido",
+   "hay rebaja por pagar pronto el comparendo",
+   "como pago la mitad de la multa",
+   "descuento del 50 por ciento comparendo",
+   "si pago ya me sale mas barato"
+  ],
+  "temas": [
+   "descuentos",
+   "reduccion de la multa",
+   "curso"
+  ]
+ },
+ {
+  "id": "PV-025",
+  "pregunta": "¿El curso para la rebaja puede ser virtual?",
+  "respuesta": "Sí, los cursos también pueden ser virtuales, con autenticación biométrica a través del RUNT. También se hacen en un organismo de tránsito, un centro de enseñanza automovilística o un centro integral de atención registrados ante el RUNT.",
+  "citas": [
+   "L769-2002-art136"
+  ],
+  "variantes": [
+   "puedo hacer el curso de transito por internet",
+   "el curso del comparendo es virtual o presencial",
+   "donde hago el curso para el descuento",
+   "curso virtual para la multa"
+  ],
+  "temas": [
+   "curso",
+   "descuentos"
+  ]
+ },
+ {
+  "id": "PV-026",
+  "pregunta": "¿Qué pasa si acepto la multa, pero no la pago a tiempo?",
+  "respuesta": "Si aceptaste la infracción y no pagas en los plazos de reducción, debes pagar el cien por ciento (100 %) de la multa más los intereses moratorios.",
+  "citas": [
+   "L769-2002-art136"
+  ],
+  "variantes": [
+   "si no pago a tiempo la multa que pasa",
+   "me cobran intereses por la multa",
+   "acepte el comparendo y no pague",
+   "se me paso el descuento y no he pagado"
+  ],
+  "temas": [
+   "descuentos",
+   "multa",
+   "intereses"
+  ]
+ },
+ {
+  "id": "PV-027",
+  "pregunta": "¿Puedo pagar o presentarme en otra ciudad?",
+  "respuesta": "Sí. El pago de la multa y la comparecencia pueden hacerse en cualquier lugar del país.",
+  "citas": [
+   "L769-2002-art136"
+  ],
+  "variantes": [
+   "me pusieron la multa en otra ciudad donde pago",
+   "tengo que ir a la ciudad del comparendo",
+   "puedo pagar en cualquier parte del pais",
+   "puedo ir a la audiencia en mi ciudad"
+  ],
+  "temas": [
+   "pago",
+   "comparecencia",
+   "audiencia"
+  ]
+ },
+ {
+  "id": "PV-028",
+  "pregunta": "¿Cuándo prescribe una multa de tránsito?",
+  "respuesta": "Las sanciones de tránsito prescriben en tres (3) años contados desde que ocurrió el hecho. La prescripción se declara de oficio y se interrumpe con la notificación del mandamiento de pago.",
+  "citas": [
+   "L769-2002-art159"
+  ],
+  "variantes": [
+   "las multas de transito prescriben",
+   "cuanto tiempo dura una multa",
+   "despues de cuantos años se vence una multa",
+   "prescripcion de comparendos"
+  ],
+  "temas": [
+   "prescripcion",
+   "plazos",
+   "cobro coactivo"
+  ]
+ },
+ {
+  "id": "PV-029",
+  "pregunta": "¿Qué es la caducidad de un comparendo?",
+  "respuesta": "La acción por una infracción de tránsito caduca al año (1), contado desde que ocurrieron los hechos. En ese año la autoridad debe decidir si impone la sanción.",
+  "citas": [
+   "L769-2002-art161",
+   "L1843-2017-art11"
+  ],
+  "variantes": [
+   "cuando caduca un comparendo",
+   "el comparendo se vence",
+   "cuanto tiempo tiene transito para sancionarme",
+   "caducidad de la multa de transito"
+  ],
+  "temas": [
+   "caducidad",
+   "plazos"
+  ]
+ },
+ {
+  "id": "PV-030",
+  "pregunta": "¿Puedo apelar la decisión de la audiencia?",
+  "respuesta": "Contra las decisiones del proceso proceden los recursos de reposición y apelación. La apelación procede solo contra la decisión que pone fin a la primera instancia: debes presentarla de forma oral y sustentarla en la misma audiencia en que se dicta.",
+  "citas": [
+   "L769-2002-art142"
+  ],
+  "variantes": [
+   "como apelo la multa",
+   "que recursos tengo contra la decision",
+   "no estoy de acuerdo con el fallo de transito",
+   "puedo poner reposicion"
+  ],
+  "temas": [
+   "recursos",
+   "reposicion",
+   "apelacion",
+   "audiencia"
+  ]
+ },
+ {
+  "id": "PV-031",
+  "pregunta": "¿Qué pasa si no resuelven mi recurso?",
+  "respuesta": "La decisión sobre los recursos debe expedirse en un (1) año desde que los presentaste en debida forma y a tiempo. Si no se deciden en ese plazo, se entienden fallados a tu favor.",
+  "citas": [
+   "L769-2002-art161",
+   "L1843-2017-art11"
+  ],
+  "variantes": [
+   "pusieron mi recurso y no contestan",
+   "cuanto se demoran en resolver la apelacion",
+   "si no responden el recurso gano",
+   "plazo para resolver un recurso de transito"
+  ],
+  "temas": [
+   "recursos",
+   "caducidad",
+   "plazos"
+  ]
+ },
+ {
+  "id": "PV-032",
+  "pregunta": "¿Qué significa el código de mi comparendo?",
+  "respuesta": "El código indica la infracción. Las infracciones y sus multas están en el artículo 131 del Código de Tránsito, en grupos con letras de la A a la G. Registra tu comparendo en Mis casos para ver la descripción de tu código.",
+  "citas": [
+   "L769-2002-art131"
+  ],
+  "variantes": [
+   "que quiere decir el codigo del comparendo",
+   "que significa la letra y el numero del comparendo",
+   "como se que infraccion me pusieron",
+   "que es el codigo de infraccion"
+  ],
+  "temas": [
+   "codigos de infraccion",
+   "infracciones",
+   "multas"
+  ]
+ },
+ {
+  "id": "PV-040",
+  "pregunta": "¿Qué pasa si no quiero firmar el comparendo?",
+  "respuesta": "El comparendo debe ir firmado por el conductor, siempre que sea posible. Si te niegas a firmar o a presentar la licencia, firma por ti un testigo, que debe identificarse plenamente.",
+  "citas": [
+   "L769-2002-art135"
+  ],
+  "variantes": [
+   "me negue a firmar el comparendo",
+   "tengo que firmar el comparendo",
+   "si no firmo el parte que pasa",
+   "quien firma si yo no firmo"
+  ],
+  "temas": [
+   "comparendo",
+   "testigo",
+   "me_pararon"
+  ]
+ },
+ {
+  "id": "PV-041",
+  "pregunta": "¿Qué datos debe tener el comparendo?",
+  "respuesta": "Debe indicar el número de tu licencia de conducción, tu nombre, teléfono y dirección, y el nombre y número de placa del agente.",
+  "citas": [
+   "L769-2002-art129"
+  ],
+  "variantes": [
+   "que tiene que decir el comparendo",
+   "el comparendo debe tener mi nombre",
+   "que informacion lleva un comparendo",
+   "que debe anotar el agente en el comparendo"
+  ],
+  "temas": [
+   "comparendo",
+   "me_pararon"
+  ]
+ },
+ {
+  "id": "PV-042",
+  "pregunta": "¿Qué días son festivos en Colombia?",
+  "respuesta": "La Ley 51 de 1983 fija estos festivos: 1 y 6 de enero, 19 de marzo, 1 de mayo, 29 de junio, 20 de julio, 7 y 15 de agosto, 12 de octubre, 1 y 11 de noviembre, 8 y 25 de diciembre, Jueves y Viernes Santo, Ascensión, Corpus Christi y Sagrado Corazón; varios se pasan al lunes siguiente. La Ley 2578 de 2026 declaró festivo nacional el 9 de julio.",
+  "citas": [
+   "L51-1983-art1",
+   "L2578-2026-art6"
+  ],
+  "variantes": [
+   "cuales son los festivos",
+   "que festivos se pasan para el lunes",
+   "el 9 de julio es festivo",
+   "lista de festivos de colombia"
+  ],
+  "temas": [
+   "festivos",
+   "plazos"
+  ]
+ },
+ {
+  "id": "PV-043",
+  "pregunta": "¿Qué derechos tengo sobre mis datos personales?",
+  "respuesta": "Tienes derecho a conocer, actualizar y rectificar tus datos, a pedir prueba de tu autorización, a que te informen cómo se han usado y a acceder a ellos gratis. También puedes presentar quejas ante la Superintendencia de Industria y Comercio.",
+  "citas": [
+   "L1581-2012-art8"
+  ],
+  "variantes": [
+   "que pasa con mis datos en la app",
+   "mis derechos de habeas data",
+   "puedo ver que datos tienen de mi",
+   "puedo corregir mis datos"
+  ],
+  "temas": [
+   "datos personales",
+   "derechos",
+   "privacidad"
+  ]
+ },
+ {
+  "id": "PV-044",
+  "pregunta": "¿Pueden usar mis datos sin mi autorización?",
+  "respuesta": "Para el tratamiento de tus datos se requiere tu autorización previa e informada, salvo las excepciones de la ley. Esa autorización debe obtenerse por un medio que se pueda consultar después.",
+  "citas": [
+   "L1581-2012-art9",
+   "L1581-2012-art3"
+  ],
+  "variantes": [
+   "necesitan mi permiso para guardar mis datos",
+   "por que la app me pide autorizar mis datos",
+   "que es la autorizacion de tratamiento de datos",
+   "pueden usar mis datos sin permiso"
+  ],
+  "temas": [
+   "autorización",
+   "datos personales",
+   "privacidad"
+  ]
+ },
+ {
+  "id": "PV-045",
+  "pregunta": "¿Qué me tienen que informar cuando me piden autorización de datos?",
+  "respuesta": "Deben decirte de forma clara qué tratamiento tendrán tus datos y para qué, que no estás obligado a responder preguntas sobre datos sensibles o de niños, niñas y adolescentes, qué derechos tienes y quién es el responsable, con su dirección y teléfono.",
+  "citas": [
+   "L1581-2012-art12"
+  ],
+  "variantes": [
+   "que deben decirme antes de usar mis datos",
+   "me tienen que decir para que usan mis datos",
+   "quien responde por mis datos",
+   "que informacion me deben dar sobre mis datos"
+  ],
+  "temas": [
+   "autorización",
+   "deber de informar",
+   "política de datos",
+   "privacidad"
+  ]
+ },
+ {
+  "id": "PV-VALOR",
+  "pregunta": "¿Cuánto vale mi multa?",
+  "respuesta": "El artículo 131 del Código de Tránsito agrupa las infracciones por letras, y de ese grupo depende el valor de la multa. VozVial no muestra valores en pesos, porque cambian. Consulta el valor exacto en SIMIT o en tu organismo de tránsito.",
+  "citas": [
+   "L769-2002-art131"
+  ],
+  "variantes": [
+   "cuanto vale la multa",
+   "cuanto tengo que pagar por el comparendo",
+   "cuanto cuesta el parte",
+   "valor de la multa por pasarme el semaforo en rojo",
+   "cuanto es la multa por no llevar la licencia",
+   "cuanto cuesta la multa por el cinturon",
+   "cuanto vale la multa por hablar por celular",
+   "cuanto cobran por el comparendo"
+  ],
+  "temas": [
+   "valor",
+   "multa",
+   "pagar",
+   "simit"
+  ]
+ }
+]
