@@ -4,6 +4,7 @@ import { Aviso, Destacado, Externo, Figura, Tabla, Termino } from '../componente
 import { Cabecera } from '../componentes/Cabecera';
 import { Icono } from '../componentes/Icono';
 import { CitaLiteral, CitaNorma } from '../componentes/Norma';
+import { VideoGuia } from '../componentes/VideoGuia';
 import { TEMAS_PREGUNTAS, preguntaPorId } from '../lib/buscador';
 import { ENLACES, PREGUNTAS, norma, type Pregunta } from '../lib/datos';
 
@@ -74,6 +75,8 @@ export function Preguntar() {
           </div>
         </div>
       </section>
+
+      <VideoGuia id="preguntar" />
 
       <section className="seccion" aria-labelledby="titulo-temas">
         <h2 id="titulo-temas">Temas que VozVial sabe responder</h2>

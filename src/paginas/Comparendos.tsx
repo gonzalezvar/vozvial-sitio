@@ -4,6 +4,7 @@ import { Cabecera } from '../componentes/Cabecera';
 import { Calculadora } from '../componentes/Calculadora';
 import { BuscadorCodigo, TablaFestivos } from '../componentes/HerramientasComparendo';
 import { CitaNorma } from '../componentes/Norma';
+import { VideoGuia } from '../componentes/VideoGuia';
 import { ENLACES, GRUPOS_INFRACCION, INFRACCIONES, buscarInfraccion, norma } from '../lib/datos';
 import { DIAS_FOTODETECCION, DIAS_VIA } from '../lib/plazos';
 
@@ -187,6 +188,8 @@ export function Comparendos() {
           </p>
         </Destacado>
       </section>
+
+      <VideoGuia id="comparendos" />
 
       <section className="seccion" aria-labelledby="titulo-plazos-ley">
         <h2 id="titulo-plazos-ley">Los plazos que fija la ley</h2>

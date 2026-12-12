@@ -2,6 +2,7 @@ import { Aviso, Destacado, Externo, Figura, Senal, Tabla, Termino } from '../com
 import { Cabecera } from '../componentes/Cabecera';
 import { GestorCasos } from '../componentes/casos/GestorCasos';
 import { CitaLiteral } from '../componentes/Norma';
+import { VideoGuia } from '../componentes/VideoGuia';
 import { ENLACES } from '../lib/datos';
 
 export function MisCasos() {
@@ -65,6 +66,8 @@ export function MisCasos() {
           </div>
         </div>
       </section>
+
+      <VideoGuia id="mis-casos" />
 
       <section className="seccion" aria-labelledby="titulo-estados">
         <h2 id="titulo-estados">Qué significa cada estado</h2>

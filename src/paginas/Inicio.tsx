@@ -4,6 +4,7 @@ import { Aviso, Carril, Destacado, Externo, Senal, Tabla, Termino } from '../com
 import { BotonEscuchar } from '../componentes/BotonEscuchar';
 import type { NombreIcono } from '../componentes/Icono';
 import { CitaLiteral, CitaNorma } from '../componentes/Norma';
+import { VideoGuia } from '../componentes/VideoGuia';
 import { useCasos } from '../lib/casos';
 import { useCuenta } from '../lib/cuenta';
 import { ENLACES } from '../lib/datos';
@@ -182,6 +183,8 @@ export function Inicio() {
           </li>
         </ol>
       </section>
+
+      <VideoGuia id="inicio" />
 
       <section className="seccion" aria-labelledby="titulo-plazos">
         <h2 id="titulo-plazos">Los dos plazos que debes conocer</h2>

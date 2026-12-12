@@ -1,9 +1,11 @@
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { buscarRespuesta, TEMAS_PREGUNTAS } from '../src/lib/buscador';
 import { casoMasUrgente, casosDeEjemplo, estadoCaso, ordenarCasos } from '../src/lib/casos';
 import { buscarInfraccion, normalizarCodigo, NORMAS, PREGUNTAS } from '../src/lib/datos';
 import { FechaCivil, calculadora, calcularPlazo, estadoPlazo, etiquetaPlazo, festivos } from '../src/lib/plazos';
 import { partirEnFrases } from '../src/lib/voz';
+import { GUIONES, duracionTotal, fraseEscena } from '../src/videos/guiones';
 
 const f = (iso: string) => FechaCivil.desdeISO(iso);
 
@@ -137,5 +139,35 @@ describe('voz', () => {
     const frases = partirEnFrases(texto);
     expect(frases.every((x) => x.length <= 220)).toBe(true);
     expect(frases.join(' ').replace(/\s+/g, ' ')).toBe(texto.trim().replace(/\s+/g, ' '));
+  });
+});
+
+// Incidencia #1: un video por página, con subtítulos y archivos livianos.
+describe('videos de las páginas', () => {
+  const paginas = ['inicio', 'me-pararon', 'derechos', 'comparendos', 'preguntar', 'mis-casos', 'ajustes', 'como-lo-hice'];
+  const archivo = (nombre: string) => new URL(`../public/video/${nombre}`, import.meta.url);
+
+  it('hay un guion para cada una de las 8 páginas', () => {
+    expect(GUIONES.map((g) => g.id).sort()).toEqual([...paginas].sort());
+  });
+
+  it.each(paginas)('%s tiene video de menos de 3 MB, póster y subtítulos iguales al guion', (id) => {
+    expect(statSync(archivo(`${id}.webm`)).size).toBeLessThan(3 * 1024 * 1024);
+    expect(existsSync(archivo(`${id}.png`))).toBe(true);
+    const guion = GUIONES.find((g) => g.id === id)!;
+    const vtt = readFileSync(archivo(`${id}.vtt`), 'utf8');
+    expect(vtt.startsWith('WEBVTT')).toBe(true);
+    const textos = vtt.trim().split(/\n\n/).slice(1).map((bloque) => bloque.split('\n').slice(2).join(' '));
+    expect(textos).toEqual(guion.escenas.map(fraseEscena));
+    expect(vtt).toContain(`--> 00:00:${String(duracionTotal(guion)).padStart(2, '0')}`);
+  });
+
+  it('el ejemplo del calendario coincide con la calculadora', () => {
+    const resultado = calcularPlazo('via', f('2026-07-10'));
+    expect(resultado.fechaLimite.aISO()).toBe('2026-07-21');
+    expect(resultado.festivosOmitidos.map((x) => x.fecha.aISO())).toEqual(['2026-07-13', '2026-07-20']);
+    const textos = GUIONES.find((g) => g.id === 'comparendos')!.escenas.map((e) => e.texto).join(' ');
+    expect(textos).toContain('viernes 10 de julio de 2026');
+    expect(textos).toContain('martes 21 de julio');
   });
 });

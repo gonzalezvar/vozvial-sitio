@@ -40,6 +40,21 @@ npm run build     # revisa tipos, compila y genera dist/
 npm run preview   # sirve dist/ en el puerto 4173
 ```
 
+## Videos de las páginas
+
+Cada página tiene un video corto, sin sonido, con subtítulos y la transcripción visible debajo. No se reproducen solos y usan `preload="none"`.
+
+- Los guiones están en `src/videos/guiones.json`. De ahí salen el video, los subtítulos (`.vtt`) y la transcripción.
+- Los videos se dibujan en un canvas (`herramientas/grabar-videos.js`) y se graban con el Chrome instalado, sin dependencias extra:
+
+```bash
+node scripts/grabar-videos.mjs                    # graba los 8 videos en public/video
+node scripts/grabar-videos.mjs comparendos        # graba solo uno
+node scripts/grabar-videos.mjs --muestras <carpeta>   # guarda un cuadro por escena para revisar
+```
+
+Si Chrome no está en `google-chrome`, se indica la ruta con la variable `CHROME`.
+
 ## Contenido legal
 
 - Ningún artículo, plazo ni valor de multa se inventa. Los textos legales salen de la base verificada de la app VozVial (carpeta `data` del repositorio [gonzalezvar/vozvial](https://github.com/gonzalezvar/vozvial)).
