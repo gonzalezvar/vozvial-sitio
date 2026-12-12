@@ -9,7 +9,10 @@ export type { TipoPlazo } from './dominio/ParametrosPlazos';
 export type { ResultadoPlazo } from './dominio/CalculadoraPlazos';
 export { FechaCivil } from './dominio/FechaCivil';
 
-export const festivos = new FestivosColombia();
+// La Ley 2578 de 2026, art. 6, remite a la Ley 51 de 1983 "para efectos de determinar el día
+// en el cual se disfrute del descanso": el 9 de julio pasa al lunes como los demás trasladables.
+// La tabla de festivos y la calculadora usan esta misma instancia.
+export const festivos = new FestivosColombia({ reglaNueveDeJulio: 'trasladable' });
 export const parametros = ParametrosPlazos.desdeJSON(parametrosJson as ParametrosJSON);
 export const calculadora = new CalculadoraPlazos(festivos, parametros);
 
